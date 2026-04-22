@@ -1,0 +1,86 @@
+{
+  "intent_patterns": {
+    "milk_calculation": {
+      "patterns": [
+        "How much milk per month?",
+        "Monthly milk production",
+        "Calculate yearly milk",
+        "Total milk in a year",
+        "Milk production estimate"
+      ],
+      "action": "calculate_milk_production"
+    },
+    "profit_calculation": {
+      "patterns": [
+        "Profit from 2 cows?",
+        "How much profit?",
+        "Calculate income",
+        "Dairy business profit",
+        "Monthly earnings",
+        "Yearly income from dairy"
+      ],
+      "action": "calculate_economics"
+    },
+    "health_issues": {
+      "patterns": [
+        "Cow not eating",
+        "Buffalo not eating",
+        "Loss of appetite",
+        "Animal is sick",
+        "Not drinking water",
+        "Lying down all day"
+      ],
+      "action": "diagnose_health_issue"
+    },
+    "milk_reduction": {
+      "patterns": [
+        "Milk suddenly reduced",
+        "Less milk production",
+        "Milk drop",
+        "Decreased milk yield",
+        "Why less milk?"
+      ],
+      "action": "analyze_milk_reduction"
+    },
+    "breeding": {
+      "patterns": [
+        "When to breed?",
+        "Heat detection",
+        "Artificial insemination",
+        "Pregnancy check",
+        "Calving time"
+      ],
+      "action": "reproduction_guidance"
+    },
+    "feeding": {
+      "patterns": [
+        "What to feed?",
+        "Feed ration",
+        "Nutrition plan",
+        "Mineral supplement",
+        "Green fodder"
+      ],
+      "action": "nutrition_advice"
+    },
+    "disease": {
+      "patterns": [
+        "Symptoms of disease",
+        "Fever in cow",
+        "Diarrhea",
+        "Mastitis",
+        "Foot and mouth disease"
+      ],
+      "action": "disease_information"
+    },
+    "government_schemes": {
+      "patterns": [
+        "Government subsidy",
+        "Loan for dairy",
+        "Insurance scheme",
+        "NABARD loan",
+        "Dairy development scheme"
+      ],
+      "action": "scheme_information"
+    }
+  }
+}

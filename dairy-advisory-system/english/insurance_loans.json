@@ -1,0 +1,340 @@
+{
+  "insurance_loans": {
+    "language": "english",
+    "description": "Financial protection and credit facilities for dairy farmers",
+    "livestock_insurance": {
+      "description": "Insurance coverage against death of dairy animals",
+      "coverage_types": {
+        "comprehensive": {
+          "description": "Death due to any reason except exclusions",
+          "covers": [
+            "Accident",
+            "Disease",
+            "Natural calamities (flood, cyclone, earthquake)",
+            "Fire",
+            "Lightning strike",
+            "Surgical operations",
+            "In-transit (if specified)"
+          ],
+          "exclusions": [
+            "War and nuclear risks",
+            "Willful negligence",
+            "Pre-existing diseases",
+            "Pregnancy complications (unless specified)"
+          ]
+        },
+        "mortality_only": {
+          "description": "Basic death coverage",
+          "premium": "Lower than comprehensive"
+        }
+      },
+      "sum_insured": {
+        "basis": "Current market value of animal",
+        "assessment": "By veterinarian or insurance surveyor",
+        "maximum": "As per insurer policy",
+        "depreciation": "Age-based depreciation applied"
+      },
+      "premium": {
+        "rate": "3-4% of sum insured annually",
+        "subsidy": {
+          "small_farmers": "50% premium subsidy",
+          "sc_st": "50% premium subsidy",
+          "women": "50% premium subsidy",
+          "general": "No subsidy or state-specific"
+        },
+        "payment": "Annual, can be financed with loan"
+      },
+      "claim_process": {
+        "immediate_steps": [
+          "Inform insurance company within 24 hours",
+          "Do not dispose carcass without permission",
+          "Preserve carcass (if possible)",
+          "Inform local veterinarian"
+        ],
+        "documentation": [
+          "Claim form (from insurer)",
+          "Policy copy",
+          "Post-mortem report by veterinarian",
+          "Death certificate",
+          "FIR (if accident/theft)",
+          "Photographs of dead animal",
+          "Ear tag/identification proof"
+        ],
+        "timeline": "Settlement within 30 days of complete documentation",
+        "payment": "Direct to bank account or loan adjustment"
+      },
+      "eligibility": {
+        "animal_age": "6 months to 10 years (varies by insurer)",
+        "health": "Healthy animals only, vet certificate required",
+        "identification": "Ear tag or permanent identification mandatory",
+        "ownership": "Clear ownership proof required"
+      },
+      "insurance_providers": [
+        "General Insurance Corporation (GIC)",
+        "National Insurance Company",
+        "Oriental Insurance Company",
+        "United India Insurance",
+        "Private insurers (ICICI Lombard, Bajaj Allianz, etc.)"
+      ]
+    },
+    "loan_schemes": {
+      "dairy_loan": {
+        "description": "Term loan for dairy farming activities",
+        "purpose": [
+          "Purchase of milch animals",
+          "Shed construction",
+          "Equipment purchase (milking machine, cooler)",
+          "Feed storage facility",
+          "Biogas plant",
+          "Working capital"
+        ],
+        "loan_amount": {
+          "small_farmers": "Up to Rs. 10 lakhs",
+          "medium_farmers": "Rs. 10-50 lakhs",
+          "large_farmers": "Above Rs. 50 lakhs"
+        },
+        "margin_money": {
+          "small_farmers": "10-15%",
+          "others": "15-25%"
+        },
+        "interest_rate": {
+          "up_to_3_lakhs": "7% (with interest subvention)",
+          "above_3_lakhs": "9-12% (varies by bank)",
+          "subsidy": "State-specific interest subsidy available"
+        },
+        "repayment": {
+          "period": "5-7 years",
+          "moratorium": "6-12 months",
+          "emi": "Monthly/quarterly based on milk income"
+        },
+        "collateral": {
+          "up_to_1_lakh": "No collateral",
+          "1_to_10_lakhs": "Hypothecation of animals and assets",
+          "above_10_lakhs": "Mortgage of land/property"
+        }
+      },
+      "kisan_credit_card_dairy": {
+        "description": "Revolving credit for dairy operations",
+        "limit_calculation": "Based on number of animals and milk production",
+        "formula": "Animals × Average annual maintenance cost",
+        "example": "5 cows × Rs. 60,000 = Rs. 3,00,000 limit",
+        "interest_rate": "7% with prompt repayment (within 1 year)",
+        "repayment": "Flexible, from milk income",
+        "validity": "5 years, annual review",
+        "additional_benefits": [
+          "ATM/debit card facility",
+          "Personal accident insurance (Rs. 50,000)",
+          "Asset insurance option",
+          "No processing fee"
+        ]
+      },
+      "mudra_loan_dairy": {
+        "description": "Micro-finance for small dairy units",
+        "categories": {
+          "shishu": {
+            "amount": "Up to Rs. 50,000",
+            "purpose": "1-2 animals, small shed"
+          },
+          "kishore": {
+            "amount": "Rs. 50,000 to 5 lakhs",
+            "purpose": "3-5 animals, equipment"
+          },
+          "tarun": {
+            "amount": "Rs. 5 lakhs to 10 lakhs",
+            "purpose": "6-10 animals, commercial dairy"
+          }
+        },
+        "interest_rate": "As per bank/NBFC norms (10-14%)",
+        "collateral": "Not required",
+        "processing": "Quick approval (7-15 days)"
+      },
+      "nabard_schemes": {
+        "dairy_entrepreneurship_development": {
+          "description": "Comprehensive dairy project financing",
+          "project_cost": "Detailed project report required",
+          "subsidy": {
+            "general": "25% back-ended subsidy",
+            "sc_st": "33.33% back-ended subsidy",
+            "women_shg": "Additional 5%"
+          },
+          "loan": "75% of project cost",
+          "components": [
+            "Animals",
+            "Shed",
+            "Equipment",
+            "Feed storage",
+            "Working capital for 1 year"
+          ]
+        },
+        "dairy_venture_capital": {
+          "description": "For large commercial dairy farms",
+          "minimum": "Rs. 50 lakhs",
+          "maximum": "Rs. 10 crores",
+          "interest_rate": "Negotiable",
+          "repayment": "7-10 years"
+        }
+      }
+    },
+    "subsidy_schemes": {
+      "animal_purchase_subsidy": {
+        "description": "Subsidy on purchase of milch animals",
+        "amount": {
+          "general": "Rs. 20,000-30,000 per animal",
+          "sc_st": "Rs. 30,000-40,000 per animal"
+        },
+        "conditions": [
+          "First-time dairy farmer or expansion",
+          "Purchase from registered sources",
+          "Minimum milk yield criteria",
+          "Insurance mandatory"
+        ],
+        "state_specific": "Varies by state"
+      },
+      "shed_construction_subsidy": {
+        "description": "Financial assistance for shed construction",
+        "amount": "25-50% of construction cost",
+        "maximum": "Rs. 80,000-1,20,000",
+        "conditions": "As per approved design and specifications"
+      },
+      "equipment_subsidy": {
+        "items": [
+          "Milking machine: 25-40% subsidy",
+          "Bulk milk cooler: 25-33% subsidy",
+          "Chaff cutter: 50% subsidy",
+          "Milk cans: 50% subsidy"
+        ],
+        "eligibility": "Dairy farmers, cooperatives, SHGs"
+      }
+    },
+    "loan_application_process": {
+      "step_1_preparation": {
+        "documents": [
+          "Identity proof (Aadhar card)",
+          "Address proof",
+          "PAN card",
+          "Bank account details (6 months statement)",
+          "Land documents (if applicable)",
+          "Caste certificate (for SC/ST benefits)",
+          "Income proof",
+          "Passport size photographs"
+        ],
+        "project_report": [
+          "Number and type of animals",
+          "Breed and source",
+          "Shed specifications",
+          "Equipment list",
+          "Feed arrangement",
+          "Expected milk production",
+          "Income and expenditure projection",
+          "Repayment schedule"
+        ]
+      },
+      "step_2_bank_selection": {
+        "options": [
+          "Nationalized banks (SBI, PNB, BOB, etc.)",
+          "Regional rural banks",
+          "Cooperative banks",
+          "NABARD through banks",
+          "Private banks (limited schemes)"
+        ],
+        "factors": "Interest rate, processing time, subsidy linkage"
+      },
+      "step_3_application": {
+        "submission": "Submit application with documents",
+        "verification": "Bank verifies documents and visits site",
+        "appraisal": "Technical appraisal by bank/NABARD",
+        "approval": "Sanction letter issued"
+      },
+      "step_4_disbursement": {
+        "animal_purchase": "Direct payment to seller or reimbursement",
+        "construction": "Stage-wise release",
+        "equipment": "After purchase verification",
+        "working_capital": "To farmer's account"
+      },
+      "step_5_monitoring": {
+        "insurance": "Mandatory for financed animals",
+        "inspection": "Periodic bank inspection",
+        "repayment": "As per schedule from milk income"
+      }
+    },
+    "financial_planning": {
+      "project_cost_estimation": {
+        "animals": "Rs. 50,000-80,000 per cow, Rs. 80,000-1,20,000 per buffalo",
+        "shed": "Rs. 15,000-25,000 per animal",
+        "equipment": "Rs. 50,000-2,00,000 (based on scale)",
+        "working_capital": "3-6 months feed and operational cost",
+        "total_for_5_animals": "Rs. 4-6 lakhs"
+      },
+      "income_projection": {
+        "milk_income": "Calculate based on yield and price",
+        "calf_sales": "Annual income from calf sales",
+        "dung_income": "Biogas/vermicompost income",
+        "total_annual": "Sum of all income sources"
+      },
+      "expenditure": {
+        "feed_cost": "60-70% of total cost",
+        "labor": "10-15%",
+        "veterinary": "5-8%",
+        "utilities": "3-5%",
+        "loan_emi": "As per loan amount",
+        "miscellaneous": "5%"
+      },
+      "break_even": {
+        "calculation": "When cumulative income equals investment",
+        "typical": "2-3 years for small dairy",
+        "factors": "Milk yield, price, management efficiency"
+      }
+    },
+    "tips_for_loan_approval": {
+      "do": [
+        "Prepare detailed project report",
+        "Show realistic projections",
+        "Have clear repayment plan",
+        "Maintain good credit history",
+        "Get technical guidance from experts",
+        "Apply through proper channels",
+        "Keep all documents ready",
+        "Be honest in application"
+      ],
+      "dont": [
+        "Don't inflate projections",
+        "Don't hide existing loans",
+        "Don't provide false information",
+        "Don't approach multiple banks simultaneously",
+        "Don't ignore insurance requirement",
+        "Don't delay repayment"
+      ]
+    },
+    "common_problems": {
+      "loan_rejection": {
+        "reasons": [
+          "Poor credit history",
+          "Inadequate margin money",
+          "Unrealistic project",
+          "Incomplete documentation",
+          "Age of applicant"
+        ],
+        "solution": "Improve credit score, arrange margin, revise project, complete documents"
+      },
+      "claim_rejection": {
+        "reasons": [
+          "Late intimation",
+          "Carcass disposed",
+          "Pre-existing disease",
+          "Incomplete documents",
+          "Negligence"
+        ],
+        "prevention": "Follow claim process strictly, maintain records, timely intimation"
+      }
+    },
+    "contact_information": {
+      "banks": "Visit nearest branch with dairy loan facility",
+      "nabard": "District development manager, NABARD",
+      "insurance": "Insurance company branch or agent",
+      "guidance": "District animal husbandry office, KVK",
+      "helpline": "Kisan Call Center: 1800-180-1551"
+    },
+    "source": "NABARD, DAHD, Insurance Companies",
+    "advisory": "Read loan and insurance documents carefully. Understand terms and conditions. Ensure timely repayment to maintain good credit. Always insure financed animals. Seek guidance from bank officials and animal husbandry department."
+  }
+}

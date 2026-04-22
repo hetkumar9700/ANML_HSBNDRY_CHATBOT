@@ -1,0 +1,259 @@
+{
+  "disease_management": {
+    "language": "english",
+    "mastitis": {
+      "description": "Inflammation of mammary gland, most common disease affecting milk production",
+      "causes": [
+        "Bacterial infection (Staphylococcus, Streptococcus, E.coli)",
+        "Poor milking hygiene",
+        "Teat injuries",
+        "Unhygienic housing",
+        "Improper milking technique"
+      ],
+      "symptoms": [
+        "Swollen, hot, hard udder",
+        "Reduced milk yield",
+        "Clots or flakes in milk",
+        "Watery or bloody milk",
+        "Pain during milking",
+        "Fever in acute cases"
+      ],
+      "management": [
+        "Isolate affected animal immediately",
+        "Contact veterinarian for diagnosis",
+        "Frequent milking of affected quarter",
+        "Apply hot fomentation",
+        "Discard milk from affected quarter",
+        "Follow veterinary treatment protocol"
+      ],
+      "prevention": [
+        "Maintain strict milking hygiene",
+        "Pre and post milking teat dipping",
+        "Regular udder washing",
+        "Dry cow therapy",
+        "Clean and dry bedding",
+        "Regular California Mastitis Test (CMT)"
+      ],
+      "source": "ICAR, DAHD",
+      "advisory": "Never administer antibiotics without veterinary prescription. Consult veterinarian immediately for proper diagnosis and treatment."
+    },
+    "foot_and_mouth_disease": {
+      "description": "Highly contagious viral disease affecting cloven-hoofed animals",
+      "causes": [
+        "FMD virus (7 serotypes)",
+        "Direct contact with infected animals",
+        "Contaminated feed and water",
+        "Airborne transmission",
+        "Fomites (equipment, clothing)"
+      ],
+      "symptoms": [
+        "High fever (104-106°F)",
+        "Blisters in mouth, tongue, gums",
+        "Blisters on feet and teats",
+        "Excessive salivation",
+        "Lameness",
+        "Sudden drop in milk production",
+        "Loss of appetite",
+        "Smacking of lips"
+      ],
+      "management": [
+        "Immediate isolation of affected animals",
+        "Report to veterinary authorities immediately",
+        "Supportive treatment only (no specific cure)",
+        "Soft, palatable feed",
+        "Clean drinking water",
+        "Wound care for blisters",
+        "Quarantine farm for 21 days"
+      ],
+      "prevention": [
+        "Regular FMD vaccination (every 6 months)",
+        "Biosecurity measures",
+        "Restrict visitor movement",
+        "Disinfection of premises",
+        "Quarantine new animals",
+        "Avoid contact with infected farms"
+      ],
+      "source": "DAHD, ICAR",
+      "advisory": "FMD is a notifiable disease. Immediate reporting to authorities is mandatory. Consult veterinarian for vaccination schedule and outbreak management."
+    },
+    "hemorrhagic_septicemia": {
+      "description": "Acute bacterial disease causing high mortality in cattle and buffalo",
+      "causes": [
+        "Pasteurella multocida bacteria",
+        "Stress factors",
+        "Sudden weather changes",
+        "Poor ventilation",
+        "Overcrowding"
+      ],
+      "symptoms": [
+        "Very high fever (105-107°F)",
+        "Swelling of throat and neck",
+        "Difficulty breathing",
+        "Nasal discharge",
+        "Sudden death (within 24 hours)",
+        "Diarrhea",
+        "Salivation"
+      ],
+      "management": [
+        "Emergency veterinary intervention required",
+        "Early antibiotic treatment (if caught early)",
+        "Supportive therapy",
+        "Isolation of sick animals",
+        "Proper disposal of dead animals"
+      ],
+      "prevention": [
+        "Annual HS vaccination (before monsoon)",
+        "Booster dose after 6 months",
+        "Avoid stress during weather changes",
+        "Maintain good ventilation",
+        "Avoid overcrowding",
+        "Quarantine new animals"
+      ],
+      "source": "DAHD, ICAR",
+      "advisory": "HS is a medical emergency with high mortality. Immediate veterinary intervention is critical. Vaccination is the best prevention."
+    },
+    "black_quarter": {
+      "description": "Acute bacterial disease affecting young cattle, causing sudden death",
+      "causes": [
+        "Clostridium chauvoei bacteria",
+        "Spores in soil",
+        "Muscle injury or trauma",
+        "Affects animals 6 months to 2 years"
+      ],
+      "symptoms": [
+        "Sudden death without symptoms",
+        "High fever",
+        "Lameness in affected limb",
+        "Swelling of muscles (crackling sound)",
+        "Depression",
+        "Loss of appetite",
+        "Rapid breathing"
+      ],
+      "management": [
+        "Usually fatal if not caught early",
+        "Emergency veterinary treatment",
+        "High dose antibiotics (if early)",
+        "Supportive care",
+        "Isolation"
+      ],
+      "prevention": [
+        "Annual BQ vaccination (6 months onwards)",
+        "Vaccinate before monsoon",
+        "Avoid grazing in endemic areas",
+        "Proper disposal of carcasses",
+        "Disinfection of premises"
+      ],
+      "source": "DAHD, ICAR",
+      "advisory": "Black Quarter is often fatal. Prevention through vaccination is essential. Consult veterinarian for vaccination schedule."
+    },
+    "brucellosis": {
+      "description": "Chronic bacterial disease causing abortion and infertility, zoonotic disease",
+      "causes": [
+        "Brucella abortus bacteria",
+        "Contact with aborted fetus/fluids",
+        "Contaminated feed and water",
+        "Breeding with infected bulls",
+        "Can transmit to humans"
+      ],
+      "symptoms": [
+        "Abortion in last trimester",
+        "Retained placenta",
+        "Repeat breeding",
+        "Reduced milk yield",
+        "Swollen joints",
+        "Orchitis in bulls"
+      ],
+      "management": [
+        "No treatment recommended (disease control program)",
+        "Test and cull policy",
+        "Isolation of aborting animals",
+        "Proper disposal of aborted material",
+        "Disinfection",
+        "Human safety precautions"
+      ],
+      "prevention": [
+        "S19 vaccination in female calves (4-8 months)",
+        "Test and cull infected animals",
+        "Quarantine new animals with testing",
+        "Avoid contact with aborted material",
+        "Use AI instead of natural service",
+        "Regular testing of herd"
+      ],
+      "source": "DAHD, ICAR",
+      "advisory": "Brucellosis is a zoonotic disease. Use protective equipment when handling animals. Consult veterinarian for testing and control measures."
+    },
+    "milk_fever": {
+      "description": "Metabolic disorder due to calcium deficiency around calving",
+      "causes": [
+        "Sudden calcium demand for milk production",
+        "Occurs within 72 hours of calving",
+        "More common in high-yielding animals",
+        "Nutritional imbalance during dry period"
+      ],
+      "symptoms": [
+        "Inability to stand",
+        "Cold ears and legs",
+        "S-shaped neck",
+        "Loss of consciousness",
+        "Reduced body temperature",
+        "Weak pulse",
+        "Constipation"
+      ],
+      "management": [
+        "Emergency veterinary treatment required",
+        "Intravenous calcium injection (by vet only)",
+        "Keep animal warm",
+        "Frequent turning if down",
+        "Supportive care",
+        "Monitor closely after treatment"
+      ],
+      "prevention": [
+        "Proper dry cow nutrition",
+        "Avoid excess calcium before calving",
+        "Vitamin D supplementation",
+        "Gradual increase in concentrate feeding",
+        "Oral calcium bolus at calving",
+        "Monitor high-risk animals closely"
+      ],
+      "source": "ICAR, NDDB",
+      "advisory": "Milk fever is a medical emergency. Only veterinarian should administer calcium injections. Improper treatment can be fatal."
+    },
+    "ketosis": {
+      "description": "Metabolic disorder due to energy deficiency in early lactation",
+      "causes": [
+        "Negative energy balance",
+        "Insufficient feed intake",
+        "High milk production demand",
+        "Occurs 2-6 weeks after calving",
+        "Poor quality feed"
+      ],
+      "symptoms": [
+        "Sudden drop in milk yield",
+        "Loss of appetite",
+        "Weight loss",
+        "Sweet/acetone smell in breath",
+        "Dull and depressed",
+        "Constipation",
+        "Nervous signs in some cases"
+      ],
+      "management": [
+        "Consult veterinarian for diagnosis",
+        "Glucose/dextrose therapy (by vet)",
+        "Propylene glycol oral drench",
+        "Increase energy in diet",
+        "Reduce stress",
+        "Supportive treatment"
+      ],
+      "prevention": [
+        "Adequate energy during transition period",
+        "Avoid obesity in dry period",
+        "Gradual increase in concentrate",
+        "Quality fodder",
+        "Minimize stress around calving",
+        "Monitor body condition score"
+      ],
+      "source": "ICAR, NDDB",
+      "advisory": "Consult veterinarian for proper diagnosis using ketone testing. Do not administer glucose without veterinary supervision."
+    }
+  }
+}

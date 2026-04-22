@@ -1,0 +1,193 @@
+{
+  "nutrition_minerals": {
+    "language": "english",
+    "feeding_principles": {
+      "description": "Scientific feeding based on animal requirements and production level",
+      "basic_requirements": {
+        "maintenance": "Feed required for body functions",
+        "production": "Additional feed for milk production",
+        "growth": "For young growing animals",
+        "pregnancy": "Extra nutrition in last trimester"
+      },
+      "feed_components": {
+        "dry_matter": "Total solid content in feed",
+        "crude_protein": "For body building and milk protein",
+        "energy": "For maintenance and production (TDN/ME)",
+        "fiber": "For rumen health and fat percentage",
+        "minerals": "For bones, milk, and metabolic functions",
+        "vitamins": "For immunity and reproduction"
+      }
+    },
+    "feeding_schedule": {
+      "milking_animals": {
+        "description": "Feed based on milk yield - 1 kg concentrate per 2.5 liters milk",
+        "green_fodder": "25-30 kg per day",
+        "dry_fodder": "5-6 kg per day",
+        "concentrate": "Calculated based on milk yield",
+        "water": "60-80 liters per day",
+        "mineral_mixture": "50 grams per day",
+        "salt": "30-50 grams per day",
+        "feeding_times": "3-4 times daily",
+        "sequence": "First green fodder, then dry fodder, then concentrate"
+      },
+      "dry_animals": {
+        "description": "Maintenance feeding during dry period",
+        "green_fodder": "15-20 kg per day",
+        "dry_fodder": "4-5 kg per day",
+        "concentrate": "1-2 kg per day",
+        "water": "40-50 liters per day",
+        "mineral_mixture": "50 grams per day",
+        "special_note": "Increase concentrate 2 weeks before calving"
+      },
+      "pregnant_animals": {
+        "description": "Extra nutrition in last 2-3 months of pregnancy",
+        "green_fodder": "20-25 kg per day",
+        "dry_fodder": "5-6 kg per day",
+        "concentrate": "2-3 kg per day",
+        "mineral_mixture": "75 grams per day",
+        "special_care": "Avoid moldy feed, ensure calcium-phosphorus balance"
+      },
+      "calves": {
+        "colostrum": "First milk within 1 hour, 1/10th of body weight",
+        "milk_feeding": "10% of body weight daily for 2-3 months",
+        "calf_starter": "From 1 week onwards, gradually increase",
+        "green_fodder": "Small quantity from 2 weeks",
+        "water": "Clean water always available",
+        "weaning": "At 3 months or 75 kg body weight"
+      }
+    },
+    "concentrate_mixture": {
+      "high_yielding": {
+        "description": "For animals giving >15 liters milk per day",
+        "ingredients": {
+          "maize": "30%",
+          "wheat_bran": "15%",
+          "rice_bran": "10%",
+          "groundnut_cake": "20%",
+          "cottonseed_cake": "15%",
+          "mineral_mixture": "2%",
+          "salt": "1%",
+          "bypass_fat": "2%",
+          "bypass_protein": "5%"
+        },
+        "crude_protein": "18-20%",
+        "tdn": "70-72%"
+      },
+      "medium_yielding": {
+        "description": "For animals giving 10-15 liters milk per day",
+        "ingredients": {
+          "maize": "25%",
+          "wheat_bran": "20%",
+          "rice_bran": "15%",
+          "groundnut_cake": "18%",
+          "cottonseed_cake": "15%",
+          "mineral_mixture": "2%",
+          "salt": "1%",
+          "molasses": "4%"
+        },
+        "crude_protein": "16-18%",
+        "tdn": "68-70%"
+      },
+      "low_yielding": {
+        "description": "For animals giving <10 liters milk per day",
+        "ingredients": {
+          "maize": "20%",
+          "wheat_bran": "25%",
+          "rice_bran": "20%",
+          "groundnut_cake": "15%",
+          "cottonseed_cake": "12%",
+          "mineral_mixture": "2%",
+          "salt": "1%",
+          "gram_chuni": "5%"
+        },
+        "crude_protein": "14-16%",
+        "tdn": "65-68%"
+      }
+    },
+    "mineral_supplementation": {
+      "importance": {
+        "description": "Essential for milk production, reproduction, and health",
+        "deficiency_signs": [
+          "Reduced milk yield",
+          "Repeat breeding",
+          "Weak bones",
+          "Poor growth",
+          "Pica (eating soil, bones)",
+          "Dull coat"
+        ]
+      },
+      "major_minerals": {
+        "calcium": {
+          "function": "Bone formation, milk production, muscle function",
+          "requirement": "50-60 grams per day for milking animals",
+          "sources": "Mineral mixture, legume fodder, calcium supplements",
+          "deficiency": "Milk fever, weak bones, reduced milk"
+        },
+        "phosphorus": {
+          "function": "Bone formation, energy metabolism, reproduction",
+          "requirement": "30-40 grams per day",
+          "sources": "Mineral mixture, oil cakes, brans",
+          "deficiency": "Repeat breeding, poor growth, pica"
+        },
+        "sodium_chloride": {
+          "function": "Fluid balance, nerve function",
+          "requirement": "30-50 grams per day",
+          "sources": "Common salt",
+          "deficiency": "Reduced appetite, low milk yield"
+        }
+      },
+      "trace_minerals": {
+        "copper": {
+          "function": "Hemoglobin formation, reproduction",
+          "deficiency": "Anemia, infertility, diarrhea"
+        },
+        "zinc": {
+          "function": "Skin health, immunity, reproduction",
+          "deficiency": "Skin lesions, poor wound healing"
+        },
+        "cobalt": {
+          "function": "Vitamin B12 synthesis",
+          "deficiency": "Anemia, poor appetite"
+        },
+        "iodine": {
+          "function": "Thyroid function, reproduction",
+          "deficiency": "Goiter, stillbirths, weak calves"
+        },
+        "selenium": {
+          "function": "Immunity, reproduction, muscle function",
+          "deficiency": "White muscle disease, retained placenta"
+        }
+      },
+      "commercial_mineral_mixture": {
+        "recommendation": "Use standard commercial mineral mixture",
+        "dosage": "50 grams per day for milking animals",
+        "mixing": "Mix with concentrate feed",
+        "storage": "Keep in dry place, avoid moisture"
+      }
+    },
+    "water_management": {
+      "importance": "Water is most important nutrient - 87% of milk is water",
+      "requirements": {
+        "milking_cow": "60-80 liters per day",
+        "milking_buffalo": "80-100 liters per day",
+        "dry_animals": "40-50 liters per day",
+        "calves": "10-15 liters per day"
+      },
+      "quality": [
+        "Clean and fresh",
+        "Free from contamination",
+        "Cool in summer",
+        "Available 24/7",
+        "Change water 2-3 times daily"
+      ],
+      "effects_of_deficiency": [
+        "Immediate drop in milk yield",
+        "Reduced feed intake",
+        "Dehydration",
+        "Health problems"
+      ]
+    },
+    "source": "ICAR, NDDB, DAHD",
+    "advisory": "Feed formulation should be done by qualified nutritionist. Sudden feed changes can cause digestive problems. Consult veterinarian for specific feeding plans."
+  }
+}

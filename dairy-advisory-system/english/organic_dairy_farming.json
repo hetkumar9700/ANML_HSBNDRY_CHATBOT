@@ -1,0 +1,345 @@
+{
+  "organic_dairy_farming": {
+    "language": "english",
+    "description": "Chemical-free, sustainable dairy farming for premium market",
+    "what_is_organic_dairy": {
+      "definition": "Dairy farming without synthetic chemicals, antibiotics, and hormones",
+      "principles": [
+        "Natural feeding",
+        "No synthetic pesticides/fertilizers",
+        "No antibiotics (except emergency)",
+        "No growth hormones",
+        "Animal welfare",
+        "Environmental sustainability"
+      ],
+      "benefits": {
+        "for_farmer": [
+          "Premium price (20-40% more)",
+          "Better market access",
+          "Sustainable farming",
+          "Reduced input cost (long term)",
+          "Certification benefits"
+        ],
+        "for_consumer": [
+          "Chemical-free milk",
+          "Better nutrition",
+          "No antibiotic residues",
+          "Ethical production"
+        ],
+        "for_environment": [
+          "Soil health improvement",
+          "Reduced pollution",
+          "Biodiversity conservation",
+          "Carbon sequestration"
+        ]
+      }
+    },
+    "organic_standards": {
+      "animal_requirements": {
+        "breed": "Indigenous or adapted breeds preferred",
+        "source": "Organically raised or conversion period",
+        "identification": "Individual identification mandatory",
+        "welfare": "Humane treatment, no cruelty"
+      },
+      "feeding_requirements": {
+        "fodder": [
+          "100% organic feed",
+          "Minimum 60% roughage in diet",
+          "No GMO feed",
+          "No synthetic additives",
+          "Own farm production preferred"
+        ],
+        "grazing": [
+          "Access to pasture mandatory",
+          "Minimum grazing period",
+          "Organic pasture management"
+        ],
+        "prohibited": [
+          "Synthetic growth promoters",
+          "Urea",
+          "Antibiotics in feed",
+          "Animal by-products (except milk)"
+        ]
+      },
+      "health_management": {
+        "allowed": [
+          "Homeopathy",
+          "Ayurveda",
+          "Herbal medicines",
+          "Vaccines (mandatory ones)",
+          "Vitamins and minerals (natural sources)"
+        ],
+        "restricted": [
+          "Antibiotics (only in emergency, with withdrawal)",
+          "Allopathic medicines (with vet prescription)"
+        ],
+        "prohibited": [
+          "Routine antibiotics",
+          "Growth hormones",
+          "Synthetic medicines (except emergency)"
+        ],
+        "withdrawal_period": "Double the normal period after antibiotic use"
+      },
+      "housing": {
+        "space": "More space than conventional (minimum 6 sq.m per animal)",
+        "bedding": "Organic, comfortable",
+        "ventilation": "Natural, adequate",
+        "access": "Outdoor access mandatory"
+      }
+    },
+    "conversion_process": {
+      "conversion_period": {
+        "land": "2-3 years for organic certification",
+        "animals": "12 months for adult animals, 6 months for young",
+        "simultaneous": "Land and animals converted together"
+      },
+      "steps": {
+        "step_1": {
+          "action": "Decision and planning",
+          "duration": "1-2 months",
+          "activities": [
+            "Understand organic standards",
+            "Assess feasibility",
+            "Prepare conversion plan",
+            "Contact certification agency"
+          ]
+        },
+        "step_2": {
+          "action": "Registration",
+          "duration": "1 month",
+          "activities": [
+            "Apply to certification body",
+            "Submit farm details",
+            "Pay registration fee",
+            "Get inspection scheduled"
+          ]
+        },
+        "step_3": {
+          "action": "Implementation",
+          "duration": "12-36 months",
+          "activities": [
+            "Stop synthetic inputs",
+            "Start organic practices",
+            "Maintain records",
+            "Periodic inspections"
+          ]
+        },
+        "step_4": {
+          "action": "Certification",
+          "duration": "After conversion period",
+          "activities": [
+            "Final inspection",
+            "Documentation review",
+            "Certificate issuance",
+            "Logo usage rights"
+          ]
+        }
+      }
+    },
+    "organic_practices": {
+      "fodder_production": {
+        "soil_management": [
+          "Organic manure (FYM, compost, vermicompost)",
+          "Green manuring",
+          "Crop rotation",
+          "Biofertilizers (Rhizobium, Azotobacter)",
+          "No synthetic fertilizers"
+        ],
+        "pest_management": [
+          "Neem-based pesticides",
+          "Biological control",
+          "Crop rotation",
+          "Resistant varieties",
+          "No synthetic pesticides"
+        ],
+        "weed_management": [
+          "Manual weeding",
+          "Mulching",
+          "Crop competition",
+          "No herbicides"
+        ]
+      },
+      "animal_health": {
+        "preventive": [
+          "Good nutrition",
+          "Clean housing",
+          "Stress reduction",
+          "Regular monitoring",
+          "Herbal supplements"
+        ],
+        "treatment": {
+          "first_choice": "Homeopathy, Ayurveda, herbal",
+          "second_choice": "Allopathic (with restrictions)",
+          "documentation": "All treatments recorded"
+        },
+        "common_remedies": {
+          "mastitis": "Turmeric application, neem oil, homeopathy",
+          "diarrhea": "Herbal decoctions, probiotics",
+          "wounds": "Turmeric, neem, honey",
+          "worms": "Herbal dewormers, papaya seeds"
+        }
+      },
+      "breeding": {
+        "method": "Natural service or AI",
+        "bull": "Organic or indigenous breed",
+        "hormones": "No synthetic hormones for heat induction"
+      }
+    },
+    "certification_process": {
+      "certification_bodies": [
+        "APEDA (Agricultural and Processed Food Products Export Development Authority)",
+        "India Organic",
+        "SGS",
+        "Control Union",
+        "Ecocert",
+        "OneCert"
+      ],
+      "documents_required": [
+        "Land records",
+        "Animal records",
+        "Input purchase records",
+        "Production records",
+        "Sales records",
+        "Farm map",
+        "Organic system plan"
+      ],
+      "inspection": {
+        "frequency": "Annual minimum",
+        "scope": "Farm, animals, records, inputs, storage",
+        "surprise_inspection": "Possible anytime"
+      },
+      "cost": {
+        "registration": "Rs. 5,000-10,000",
+        "annual_fee": "Rs. 10,000-25,000 (based on farm size)",
+        "inspection": "Rs. 5,000-15,000 per visit",
+        "total_annual": "Rs. 20,000-50,000"
+      },
+      "validity": "1 year, renewable"
+    },
+    "economics": {
+      "additional_costs": {
+        "certification": "Rs. 20,000-50,000 per year",
+        "organic_inputs": "10-20% more than conventional",
+        "labor": "20-30% more (manual operations)",
+        "transition_loss": "Possible yield reduction initially"
+      },
+      "additional_income": {
+        "premium_price": "20-40% more for organic milk",
+        "example": "Rs. 50-60 per liter vs Rs. 40-45 conventional",
+        "niche_market": "Urban, health-conscious consumers",
+        "export_potential": "International market access"
+      },
+      "break_even": "2-3 years after certification",
+      "long_term_benefit": "Sustainable, profitable"
+    },
+    "marketing": {
+      "channels": {
+        "direct_sales": "Home delivery, subscription",
+        "organic_stores": "Specialized retail outlets",
+        "farmers_market": "Weekly organic markets",
+        "online_platforms": "E-commerce websites",
+        "export": "International buyers"
+      },
+      "branding": [
+        "Use organic logo",
+        "Tell your story",
+        "Transparency",
+        "Farm visits",
+        "Social media"
+      ],
+      "pricing": "Premium but competitive"
+    },
+    "challenges": {
+      "technical": [
+        "Disease management without antibiotics",
+        "Lower initial yields",
+        "Weed and pest control",
+        "Knowledge gap"
+      ],
+      "economic": [
+        "Higher initial cost",
+        "Certification cost",
+        "Market development",
+        "Price volatility"
+      ],
+      "solutions": [
+        "Training and capacity building",
+        "Farmer groups/cooperatives",
+        "Government support",
+        "Gradual conversion",
+        "Market linkages"
+      ]
+    },
+    "government_support": {
+      "schemes": {
+        "pkvy": {
+          "full_form": "Paramparagat Krishi Vikas Yojana",
+          "support": "Rs. 50,000 per hectare for 3 years",
+          "includes": "Organic inputs, certification support"
+        },
+        "movcdner": {
+          "full_form": "Mission Organic Value Chain Development for North Eastern Region",
+          "region": "North East states",
+          "support": "Comprehensive organic farming support"
+        },
+        "state_schemes": "Various state-specific schemes available"
+      },
+      "subsidy": {
+        "certification": "50-100% subsidy available",
+        "inputs": "Subsidy on organic inputs",
+        "training": "Free training programs"
+      }
+    },
+    "record_keeping": {
+      "mandatory_records": [
+        "Daily milk production",
+        "Feed and fodder (source, quantity)",
+        "Health treatments (all details)",
+        "Breeding records",
+        "Input purchases (bills)",
+        "Sales records",
+        "Visitor log"
+      ],
+      "importance": "Essential for certification and traceability",
+      "retention": "Minimum 5 years"
+    },
+    "success_factors": {
+      "do": [
+        "Start small, scale gradually",
+        "Join organic farmer groups",
+        "Maintain meticulous records",
+        "Focus on animal welfare",
+        "Build market before full conversion",
+        "Get proper training",
+        "Be patient (takes time)"
+      ],
+      "dont": [
+        "Don't rush conversion",
+        "Don't compromise on standards",
+        "Don't expect immediate profits",
+        "Don't ignore certification requirements",
+        "Don't use prohibited inputs"
+      ]
+    },
+    "resources": {
+      "training": [
+        "KVK (Krishi Vigyan Kendra)",
+        "ICAR institutes",
+        "Organic farming organizations",
+        "Certification bodies"
+      ],
+      "information": [
+        "APEDA website",
+        "National Centre of Organic Farming",
+        "State agriculture departments"
+      ],
+      "networking": [
+        "Organic farmers associations",
+        "Online forums",
+        "Farmer producer organizations"
+      ]
+    },
+    "source": "APEDA, ICAR, National Centre of Organic Farming",
+    "advisory": "Organic dairy farming is viable but requires commitment, knowledge, and patience. Start with small scale, get proper training, and build market linkages. Certification is essential for premium price. Join farmer groups for support and learning."
+  }
+}

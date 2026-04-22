@@ -1,0 +1,207 @@
+{
+  "breed_information": {
+    "language": "english",
+    "cows": {
+      "gir": {
+        "description": "Indigenous breed from Gujarat, known for high milk yield and disease resistance",
+        "origin": "Gir forests of Gujarat",
+        "characteristics": {
+          "color": "Red to spotted white",
+          "horns": "Peculiar curved backward",
+          "body_weight": "400-450 kg (female), 550-600 kg (male)",
+          "milk_yield": "10-15 liters/day",
+          "fat_content": "4.5-5%"
+        },
+        "advantages": [
+          "Heat tolerant",
+          "Disease resistant",
+          "Good mothering ability",
+          "Adaptable to harsh conditions"
+        ],
+        "management_tips": [
+          "Provide adequate shade",
+          "Ensure clean drinking water",
+          "Regular deworming every 3 months",
+          "Balanced nutrition with minerals"
+        ],
+        "source": "NDDB, ICAR",
+        "advisory": "Consult veterinarian for breed-specific health management"
+      },
+      "sahiwal": {
+        "description": "Indigenous breed from Punjab, excellent milk producer",
+        "origin": "Sahiwal district, Pakistan (now in India)",
+        "characteristics": {
+          "color": "Reddish dun to red",
+          "horns": "Short and thick",
+          "body_weight": "400-500 kg (female), 600-700 kg (male)",
+          "milk_yield": "12-16 liters/day",
+          "fat_content": "4.5-5%"
+        },
+        "advantages": [
+          "High milk yield",
+          "Heat tolerant",
+          "Docile temperament",
+          "Good for crossbreeding"
+        ],
+        "management_tips": [
+          "Provide mineral mixture daily",
+          "Regular hoof trimming",
+          "Maintain clean housing",
+          "Monitor for mastitis"
+        ],
+        "source": "NDDB, ICAR",
+        "advisory": "Consult veterinarian for breed-specific health management"
+      },
+      "red_sindhi": {
+        "description": "Indigenous breed known for heat tolerance and milk production",
+        "origin": "Sindh region",
+        "characteristics": {
+          "color": "Red",
+          "horns": "Small and thick",
+          "body_weight": "350-400 kg (female), 450-550 kg (male)",
+          "milk_yield": "8-12 liters/day",
+          "fat_content": "4.5%"
+        },
+        "advantages": [
+          "Excellent heat tolerance",
+          "Disease resistant",
+          "Good for tropical climate",
+          "Low maintenance"
+        ],
+        "management_tips": [
+          "Suitable for extensive grazing",
+          "Provide adequate green fodder",
+          "Regular vaccination",
+          "Clean water access"
+        ],
+        "source": "NDDB, ICAR",
+        "advisory": "Consult veterinarian for breed-specific health management"
+      },
+      "hf_crossbred": {
+        "description": "Holstein Friesian crossbred with indigenous breeds for high milk yield",
+        "origin": "Crossbreeding program",
+        "characteristics": {
+          "color": "Black and white patches",
+          "body_weight": "450-550 kg (female)",
+          "milk_yield": "15-25 liters/day",
+          "fat_content": "3.5-4%"
+        },
+        "advantages": [
+          "Very high milk yield",
+          "Good feed conversion",
+          "Early maturity"
+        ],
+        "management_tips": [
+          "Requires intensive management",
+          "Controlled housing recommended",
+          "High-quality feed essential",
+          "Regular health monitoring"
+        ],
+        "source": "NDDB, ICAR",
+        "advisory": "Consult veterinarian for breed-specific health management"
+      }
+    },
+    "buffaloes": {
+      "murrah": {
+        "description": "World's best dairy buffalo breed from Haryana",
+        "origin": "Haryana, India",
+        "characteristics": {
+          "color": "Jet black",
+          "horns": "Tightly coiled",
+          "body_weight": "550-650 kg (female), 700-800 kg (male)",
+          "milk_yield": "12-18 liters/day",
+          "fat_content": "7-8%"
+        },
+        "advantages": [
+          "Highest milk yield among buffaloes",
+          "High fat content",
+          "Disease resistant",
+          "Long productive life"
+        ],
+        "management_tips": [
+          "Provide wallowing facility",
+          "Adequate water supply",
+          "Concentrate feed based on yield",
+          "Regular mineral supplementation"
+        ],
+        "source": "NDDB, ICAR",
+        "advisory": "Consult veterinarian for breed-specific health management"
+      },
+      "mehsana": {
+        "description": "Indigenous buffalo breed from Gujarat",
+        "origin": "Mehsana district, Gujarat",
+        "characteristics": {
+          "color": "Black",
+          "horns": "Medium sized, curved",
+          "body_weight": "500-600 kg (female), 650-750 kg (male)",
+          "milk_yield": "10-15 liters/day",
+          "fat_content": "7-8%"
+        },
+        "advantages": [
+          "Good milk yield",
+          "Adaptable to local conditions",
+          "Disease resistant",
+          "Good for semi-intensive system"
+        ],
+        "management_tips": [
+          "Provide shade and water",
+          "Green fodder essential",
+          "Regular deworming",
+          "Monitor body condition"
+        ],
+        "source": "NDDB, ICAR",
+        "advisory": "Consult veterinarian for breed-specific health management"
+      },
+      "jaffarabadi": {
+        "description": "Heavy breed from Gujarat, good milk producer",
+        "origin": "Jaffar abad, Gujarat",
+        "characteristics": {
+          "color": "Black",
+          "horns": "Heavy, drooping",
+          "body_weight": "600-700 kg (female), 800-1000 kg (male)",
+          "milk_yield": "12-16 liters/day",
+          "fat_content": "7-8%"
+        },
+        "advantages": [
+          "Heavy milk producer",
+          "Good for meat production",
+          "Hardy breed",
+          "Long lactation period"
+        ],
+        "management_tips": [
+          "Requires spacious housing",
+          "Adequate feeding essential",
+          "Regular health check-ups",
+          "Hoof care important"
+        ],
+        "source": "NDDB, ICAR",
+        "advisory": "Consult veterinarian for breed-specific health management"
+      },
+      "surti": {
+        "description": "Compact breed from Gujarat, good for small farms",
+        "origin": "Surat district, Gujarat",
+        "characteristics": {
+          "color": "Black or brown",
+          "horns": "Sickle shaped",
+          "body_weight": "400-500 kg (female), 550-650 kg (male)",
+          "milk_yield": "8-12 liters/day",
+          "fat_content": "7-9%"
+        },
+        "advantages": [
+          "Suitable for small farms",
+          "High fat content",
+          "Low maintenance",
+          "Good for grazing"
+        ],
+        "management_tips": [
+          "Suitable for semi-intensive system",
+          "Provide mineral mixture",
+          "Regular vaccination",
+          "Clean water essential"
+        ],
+        "source": "NDDB, ICAR",
+        "advisory": "Consult veterinarian for breed-specific health management"
+      }
+    }
+  }
+}

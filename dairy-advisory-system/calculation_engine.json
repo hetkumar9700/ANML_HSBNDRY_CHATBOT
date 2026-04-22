@@ -1,0 +1,88 @@
+{
+  "calculation_engine": {
+    "milk_production": {
+      "formulas": {
+        "monthly_milk": {
+          "formula": "daily_milk_liters × 30",
+          "description": "Calculate monthly milk production",
+          "unit": "liters"
+        },
+        "yearly_milk": {
+          "formula": "daily_milk_liters × 300",
+          "description": "Calculate yearly milk production (accounting for dry period)",
+          "unit": "liters"
+        },
+        "multi_animal": {
+          "formula": "sum(daily_milk_per_animal) × days",
+          "description": "Calculate production for multiple animals"
+        }
+      }
+    },
+    "economics": {
+      "formulas": {
+        "gross_income": {
+          "formula": "total_milk_liters × price_per_liter",
+          "description": "Calculate gross income from milk sales",
+          "unit": "currency"
+        },
+        "net_profit": {
+          "formula": "gross_income - total_costs",
+          "description": "Calculate net profit",
+          "components": {
+            "total_costs": [
+              "feed_cost",
+              "veterinary_cost",
+              "labor_cost",
+              "electricity_water",
+              "maintenance",
+              "insurance"
+            ]
+          }
+        },
+        "profit_per_animal": {
+          "formula": "net_profit / number_of_animals",
+          "description": "Calculate profit per animal"
+        },
+        "break_even_price": {
+          "formula": "total_costs / total_milk_liters",
+          "description": "Minimum price needed to break even"
+        }
+      }
+    },
+    "examples": {
+      "single_cow": {
+        "input": {
+          "daily_milk": 15,
+          "price_per_liter": 45,
+          "daily_feed_cost": 250,
+          "other_monthly_costs": 2000
+        },
+        "output": {
+          "monthly_milk": 450,
+          "monthly_income": 20250,
+          "monthly_feed_cost": 7500,
+          "total_monthly_cost": 9500,
+          "monthly_profit": 10750
+        }
+      },
+      "multiple_animals": {
+        "input": {
+          "animals": [
+            {"type": "cow", "daily_milk": 15},
+            {"type": "cow", "daily_milk": 12},
+            {"type": "buffalo", "daily_milk": 10}
+          ],
+          "price_per_liter": 45,
+          "daily_cost_per_animal": 250
+        },
+        "output": {
+          "total_daily_milk": 37,
+          "monthly_milk": 1110,
+          "monthly_income": 49950,
+          "monthly_cost": 22500,
+          "monthly_profit": 27450
+        }
+      }
+    }
+  }
+}

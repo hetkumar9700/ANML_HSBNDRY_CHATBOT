@@ -1,0 +1,213 @@
+{
+  "fodder_production": {
+    "language": "english",
+    "description": "Green and dry fodder cultivation for year-round availability",
+    "importance": [
+      "Reduces feeding cost (60-70% of total cost)",
+      "Provides essential nutrients",
+      "Improves milk production",
+      "Better than purchased feed",
+      "Sustainable farming"
+    ],
+    "green_fodder_crops": {
+      "maize": {
+        "description": "High yielding, palatable fodder crop",
+        "season": "Kharif (June-July) and Rabi (October-November)",
+        "varieties": "African Tall, J-1006, Moti, Manjari",
+        "seed_rate": "25-30 kg per acre",
+        "yield": "250-350 quintals per acre",
+        "harvesting": "50-60 days after sowing",
+        "feeding": "Chop before feeding, mix with dry fodder",
+        "nutritive_value": "Good energy source, moderate protein"
+      },
+      "sorghum": {
+        "description": "Drought tolerant, multi-cut fodder",
+        "season": "Kharif and summer",
+        "varieties": "MP Chari, HC-136, HC-308, CSV-15",
+        "seed_rate": "15-20 kg per acre",
+        "yield": "200-300 quintals per acre",
+        "harvesting": "45-50 days, can take 2-3 cuts",
+        "caution": "Young plants may contain prussic acid - feed after 45 days",
+        "nutritive_value": "Good energy, moderate protein"
+      },
+      "berseem": {
+        "description": "Excellent winter legume fodder",
+        "season": "Rabi (October-November)",
+        "varieties": "Mescavi, Wardan, BL-1, BL-10",
+        "seed_rate": "8-10 kg per acre",
+        "yield": "400-500 quintals per acre (4-5 cuts)",
+        "harvesting": "First cut at 50-55 days, then every 25-30 days",
+        "advantages": "High protein, improves soil fertility",
+        "nutritive_value": "Excellent protein source (15-20% CP)"
+      },
+      "lucerne": {
+        "description": "Perennial legume, queen of fodders",
+        "season": "Rabi (October) - lasts 3-5 years",
+        "varieties": "Anand-2, RL-88, Chetak",
+        "seed_rate": "8-10 kg per acre",
+        "yield": "500-700 quintals per year (6-8 cuts)",
+        "harvesting": "First cut at 60 days, then every 30-35 days",
+        "advantages": "High protein, long duration, soil improvement",
+        "nutritive_value": "Very high protein (18-22% CP)"
+      },
+      "napier_grass": {
+        "description": "Perennial grass, high yielding",
+        "season": "Plant once, lasts 4-5 years",
+        "planting": "Root slips, February-March or June-July",
+        "spacing": "60 cm x 60 cm",
+        "yield": "800-1000 quintals per year (6-8 cuts)",
+        "harvesting": "First cut at 60 days, then every 45 days",
+        "advantages": "Perennial, high yield, low maintenance",
+        "nutritive_value": "Moderate protein, good bulk"
+      },
+      "hybrid_napier": {
+        "description": "Cross of napier and bajra, very high yielding",
+        "varieties": "NB-21, APBN-1, Phule Jaywant",
+        "planting": "Root slips",
+        "yield": "1000-1500 quintals per year",
+        "advantages": "Highest yielding, good quality",
+        "nutritive_value": "Better than napier"
+      }
+    },
+    "dry_fodder": {
+      "wheat_straw": {
+        "availability": "After wheat harvest (April-May)",
+        "treatment": "Urea treatment improves digestibility",
+        "nutritive_value": "Low protein, mainly fiber",
+        "feeding": "Mix with green fodder and concentrate"
+      },
+      "paddy_straw": {
+        "availability": "After rice harvest",
+        "treatment": "Urea treatment recommended",
+        "nutritive_value": "Lower than wheat straw",
+        "feeding": "Chop and mix with other feeds"
+      },
+      "hay": {
+        "description": "Dried green fodder",
+        "making": "Cut fodder at flowering, dry in sun for 3-4 days",
+        "storage": "Store in dry place",
+        "quality": "Green color, leafy, no mold",
+        "nutritive_value": "Better than straw"
+      }
+    },
+    "fodder_cultivation_practices": {
+      "land_preparation": [
+        "Deep plowing",
+        "2-3 harrowing",
+        "Level field",
+        "Good drainage"
+      ],
+      "seed_treatment": [
+        "Use quality seed",
+        "Treat with fungicide",
+        "Inoculation for legumes"
+      ],
+      "sowing": [
+        "Timely sowing",
+        "Proper seed rate",
+        "Correct depth (2-3 cm)",
+        "Line sowing preferred"
+      ],
+      "fertilizer": {
+        "cereals": "60:30:0 NPK per acre",
+        "legumes": "8:16:0 NPK per acre (no nitrogen)",
+        "application": "Half at sowing, half after first cut"
+      },
+      "irrigation": [
+        "First irrigation immediately after sowing",
+        "Subsequent at 15-20 days interval",
+        "More frequent in summer",
+        "Avoid water logging"
+      ],
+      "weed_control": [
+        "Manual weeding",
+        "Herbicide if needed",
+        "Timely harvesting prevents weeds"
+      ]
+    },
+    "fodder_preservation": {
+      "silage": {
+        "description": "Preserved green fodder through fermentation",
+        "suitable_crops": "Maize, sorghum, hybrid napier",
+        "method": [
+          "Harvest at 50% flowering",
+          "Chop into 2-3 cm pieces",
+          "Fill in pit/bag tightly",
+          "Remove air completely",
+          "Seal airtight",
+          "Ready in 45 days"
+        ],
+        "advantages": [
+          "Year-round availability",
+          "Preserves nutrients",
+          "Palatable",
+          "Reduces wastage"
+        ],
+        "feeding": "10-15 kg per animal per day"
+      },
+      "hay_making": {
+        "description": "Sun-dried green fodder",
+        "method": [
+          "Cut at early flowering",
+          "Spread in thin layer",
+          "Turn 2-3 times daily",
+          "Dry for 3-4 days",
+          "Store in dry place"
+        ],
+        "quality_indicators": "Green color, leafy, aromatic",
+        "storage": "Protect from rain and moisture"
+      },
+      "urea_treatment": {
+        "description": "Improves digestibility of dry fodder",
+        "method": [
+          "Chop straw into 2-3 cm",
+          "Mix 4 kg urea in 100 liters water",
+          "Sprinkle on 100 kg straw",
+          "Cover with plastic for 21 days",
+          "Air for 2-3 days before feeding"
+        ],
+        "benefits": "Increases protein and digestibility by 30-40%"
+      }
+    },
+    "fodder_planning": {
+      "area_calculation": {
+        "green_fodder": "0.4 acre per animal for year-round",
+        "perennial_grass": "0.1 acre per animal",
+        "seasonal_crops": "0.3 acre per animal"
+      },
+      "cropping_pattern": {
+        "kharif": "Maize, sorghum, cowpea",
+        "rabi": "Berseem, lucerne, oats",
+        "summer": "Sorghum, maize, hybrid napier",
+        "perennial": "Napier, hybrid napier, lucerne"
+      },
+      "year_round_availability": [
+        "Grow mix of seasonal and perennial",
+        "Stagger sowing dates",
+        "Preserve surplus as silage/hay",
+        "Plan for lean period"
+      ]
+    },
+    "common_problems": {
+      "low_yield": {
+        "causes": "Poor seed, inadequate fertilizer, water stress",
+        "solution": "Use quality inputs, proper management"
+      },
+      "pest_attack": {
+        "common_pests": "Stem borer, aphids",
+        "management": "Timely sowing, resistant varieties, need-based pesticide"
+      },
+      "disease": {
+        "common": "Rust, blight",
+        "management": "Seed treatment, crop rotation, resistant varieties"
+      }
+    },
+    "economics": {
+      "cost": "Rs. 8,000-12,000 per acre",
+      "returns": "Green fodder worth Rs. 20,000-30,000 per acre",
+      "benefit": "Saves 50-60% on feed cost compared to purchase"
+    },
+    "source": "ICAR, IGFRI, DAHD",
+    "advisory": "Fodder cultivation is most economical way to feed animals. Plan for year-round availability. Contact nearest KVK for location-specific varieties and practices."
+  }
+}

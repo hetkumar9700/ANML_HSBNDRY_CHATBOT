@@ -1,0 +1,256 @@
+{
+  "milk_production_testing": {
+    "language": "english",
+    "milk_production_factors": {
+      "description": "Factors affecting milk yield and quality",
+      "genetic": {
+        "breed": "Different breeds have different potential",
+        "individual": "Within breed variation",
+        "inheritance": "50-60% heritable"
+      },
+      "physiological": {
+        "lactation_stage": {
+          "early": "Peak milk at 4-6 weeks",
+          "mid": "Gradual decline",
+          "late": "Low production before drying"
+        },
+        "lactation_number": "Increases up to 5-6 lactations",
+        "age_at_first_calving": "24-30 months optimal",
+        "calving_interval": "12-13 months ideal",
+        "dry_period": "60 days essential"
+      },
+      "nutritional": {
+        "importance": "Most important manageable factor",
+        "energy": "Directly affects milk yield",
+        "protein": "Affects milk protein content",
+        "minerals": "Essential for production",
+        "water": "87% of milk is water"
+      },
+      "environmental": {
+        "temperature": "Heat stress reduces production",
+        "humidity": "High humidity worsens heat stress",
+        "season": "Lower in summer, higher in winter",
+        "housing": "Comfort affects production"
+      },
+      "management": {
+        "milking_routine": "Consistent timing and method",
+        "health": "Disease reduces production",
+        "stress": "Any stress reduces milk",
+        "care": "Good care improves production"
+      }
+    },
+    "milk_composition": {
+      "description": "Normal composition of cow and buffalo milk",
+      "cow_milk": {
+        "water": "87%",
+        "fat": "3.5-4.5%",
+        "protein": "3.2-3.5%",
+        "lactose": "4.7-4.9%",
+        "minerals": "0.7%",
+        "snf": "8.5-9%"
+      },
+      "buffalo_milk": {
+        "water": "82%",
+        "fat": "7-8%",
+        "protein": "4.0-4.5%",
+        "lactose": "4.8-5.0%",
+        "minerals": "0.8%",
+        "snf": "9.5-10%"
+      }
+    },
+    "milk_testing": {
+      "description": "Quality testing for payment and monitoring",
+      "fat_test": {
+        "method": "Gerber method (most common)",
+        "principle": "Centrifugal separation",
+        "time": "5 minutes",
+        "accuracy": "±0.1%",
+        "importance": "Major payment factor"
+      },
+      "snf_test": {
+        "full_form": "Solid Not Fat",
+        "components": "Protein, lactose, minerals",
+        "method": "Lactometer + fat test calculation",
+        "normal_range": "8.5-9% (cow), 9.5-10% (buffalo)",
+        "importance": "Quality indicator, payment factor"
+      },
+      "adulteration_tests": {
+        "water": {
+          "test": "Lactometer reading",
+          "normal": "28-32 for cow, 30-34 for buffalo",
+          "indication": "Below normal indicates water addition"
+        },
+        "starch": {
+          "test": "Iodine test",
+          "positive": "Blue color"
+        },
+        "urea": {
+          "test": "Chemical test",
+          "indication": "Added to increase SNF reading"
+        },
+        "detergent": {
+          "test": "Foam test",
+          "indication": "Excessive foam"
+        }
+      },
+      "microbial_quality": {
+        "methylene_blue_test": "Indicates bacterial load",
+        "standard_plate_count": "Total bacterial count",
+        "coliform_test": "Hygiene indicator",
+        "importance": "Shelf life and safety"
+      }
+    },
+    "milking_management": {
+      "description": "Proper milking for maximum yield and quality",
+      "preparation": {
+        "animal": [
+          "Calm and comfortable environment",
+          "Clean udder and teats",
+          "Wash with clean water",
+          "Dry with clean cloth"
+        ],
+        "milker": [
+          "Clean hands",
+          "Short nails",
+          "No disease",
+          "Calm approach"
+        ],
+        "equipment": [
+          "Clean milking bucket",
+          "Clean cloth",
+          "Teat dip cup"
+        ]
+      },
+      "milking_technique": {
+        "hand_milking": {
+          "method": "Full hand method (thumb and finger)",
+          "avoid": "Stripping method (damages teats)",
+          "sequence": "Front quarters first, then rear",
+          "complete_milking": "Ensure complete let-down"
+        },
+        "machine_milking": {
+          "advantages": "Faster, hygienic, less labor",
+          "requirements": "Proper training, maintenance",
+          "precautions": "Avoid over-milking, teat damage",
+          "suitable_for": "Large herds"
+        }
+      },
+      "milking_routine": {
+        "frequency": "2 times daily (12 hours interval)",
+        "timing": "Same time daily",
+        "sequence": "Same order of animals",
+        "duration": "5-7 minutes per animal",
+        "importance": "Consistency is key"
+      },
+      "pre_milking": {
+        "stimulation": "Washing and drying stimulates let-down",
+        "strip_cup": "First 2-3 streams in strip cup",
+        "check": "Check for mastitis (clots, color change)",
+        "wait": "1-2 minutes for complete let-down"
+      },
+      "post_milking": {
+        "teat_dipping": {
+          "importance": "Prevents mastitis",
+          "solution": "Iodine-based teat dip",
+          "method": "Dip all four teats immediately",
+          "coverage": "Cover entire teat"
+        },
+        "feeding": "Provide concentrate during/after milking",
+        "standing": "Keep standing for 30 minutes"
+      }
+    },
+    "milk_handling": {
+      "description": "Proper handling maintains quality",
+      "immediate_cooling": {
+        "importance": "Prevents bacterial growth",
+        "target": "Cool to 4°C within 2 hours",
+        "methods": [
+          "Bulk milk cooler (best)",
+          "Immersion in cold water",
+          "Ice bank"
+        ]
+      },
+      "storage": {
+        "temperature": "4°C or below",
+        "duration": "Maximum 48 hours",
+        "container": "Stainless steel or food-grade plastic",
+        "covering": "Always covered"
+      },
+      "transportation": {
+        "insulated_cans": "Maintain cold chain",
+        "avoid": "Sunlight, heat exposure",
+        "time": "Minimize time to processing"
+      },
+      "hygiene": {
+        "equipment_cleaning": [
+          "Rinse with cold water immediately",
+          "Wash with hot water and detergent",
+          "Rinse with clean water",
+          "Sanitize before use",
+          "Air dry"
+        ],
+        "personal_hygiene": [
+          "Clean clothes",
+          "Wash hands",
+          "No smoking during milking",
+          "Cover wounds"
+        ]
+      }
+    },
+    "milk_records": {
+      "description": "Essential for management decisions",
+      "daily_records": {
+        "individual_yield": "Each animal's milk",
+        "morning_evening": "Separate recording",
+        "quality": "Fat, SNF if tested",
+        "abnormalities": "Any unusual observation"
+      },
+      "monthly_summary": {
+        "total_production": "Sum of daily yields",
+        "average_per_animal": "Total/number of animals",
+        "lactation_stage": "Days in milk",
+        "comparison": "With previous months"
+      },
+      "uses": [
+        "Identify high and low producers",
+        "Feeding adjustments",
+        "Breeding decisions",
+        "Culling decisions",
+        "Economic analysis"
+      ]
+    },
+    "increasing_milk_production": {
+      "genetic_improvement": [
+        "Use superior bulls for AI",
+        "Select daughters of high-yielders",
+        "Cull low producers"
+      ],
+      "nutritional_management": [
+        "Balanced ration",
+        "Adequate energy and protein",
+        "Mineral supplementation",
+        "Quality fodder",
+        "Plenty of water"
+      ],
+      "health_management": [
+        "Regular deworming",
+        "Vaccination",
+        "Mastitis control",
+        "Prompt treatment of diseases"
+      ],
+      "reproductive_management": [
+        "Optimal calving interval",
+        "Proper dry period",
+        "Good calving management"
+      ],
+      "comfort": [
+        "Proper housing",
+        "Heat stress management",
+        "Reduce stress",
+        "Good milking routine"
+      ]
+    },
+    "source": "ICAR, NDDB, DAHD",
+    "advisory": "Milk quality affects price and consumer health. Maintain strict hygiene. Never adulterate milk. Regular testing helps monitor animal health and production."
+  }
+}

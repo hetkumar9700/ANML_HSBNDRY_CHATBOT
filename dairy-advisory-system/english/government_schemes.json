@@ -1,0 +1,261 @@
+{
+  "government_schemes": {
+    "language": "english",
+    "dairy_development": {
+      "national_dairy_plan": {
+        "description": "Scientifically increasing milk production and productivity",
+        "implementing_agency": "NDDB",
+        "components": [
+          "Breed improvement through AI",
+          "Feed and fodder development",
+          "Infrastructure development",
+          "Milk procurement and marketing"
+        ],
+        "benefits": [
+          "Free AI services",
+          "Subsidized feed",
+          "Training programs",
+          "Milk testing facilities"
+        ],
+        "eligibility": "Dairy farmers in project areas",
+        "contact": "District dairy development office, NDDB"
+      },
+      "dairy_entrepreneurship_development_scheme": {
+        "description": "Financial support for setting up dairy units",
+        "implementing_agency": "DAHD, NABARD",
+        "components": {
+          "small_dairy": "2-10 animals",
+          "medium_dairy": "11-20 animals",
+          "large_dairy": "Above 20 animals"
+        },
+        "subsidy": {
+          "general": "25% of project cost",
+          "sc_st": "33.33% of project cost",
+          "women": "Additional benefits"
+        },
+        "loan": "Available through NABARD",
+        "eligibility": [
+          "Individual farmers",
+          "Self-help groups",
+          "Dairy cooperatives"
+        ],
+        "contact": "District animal husbandry office, NABARD"
+      },
+      "rashtriya_gokul_mission": {
+        "description": "Indigenous breed conservation and development",
+        "implementing_agency": "DAHD",
+        "objectives": [
+          "Breed improvement of indigenous cattle",
+          "Establish Gokul Grams",
+          "Promote indigenous breeds",
+          "Distribute high genetic merit bulls"
+        ],
+        "benefits": [
+          "Quality breeding bulls",
+          "Training on breed management",
+          "Financial support for breed conservation"
+        ],
+        "focus_breeds": "Gir, Sahiwal, Red Sindhi, Rathi, Tharparkar",
+        "contact": "State animal husbandry department"
+      }
+    },
+    "financial_assistance": {
+      "nabard_dairy_loan": {
+        "description": "Loan for dairy farming activities",
+        "loan_amount": "Up to Rs. 10 lakhs for small farmers",
+        "interest_rate": "Subsidized rates (varies by state)",
+        "subsidy": "Back-ended capital subsidy available",
+        "repayment": "5-7 years with moratorium period",
+        "coverage": [
+          "Purchase of animals",
+          "Shed construction",
+          "Equipment purchase",
+          "Working capital"
+        ],
+        "eligibility": [
+          "Individual farmers",
+          "Dairy cooperatives",
+          "Self-help groups"
+        ],
+        "documents": [
+          "Project report",
+          "Land documents",
+          "Identity proof",
+          "Bank account details"
+        ],
+        "contact": "Nearest bank, NABARD office"
+      },
+      "kisan_credit_card": {
+        "description": "Credit facility for dairy farmers",
+        "purpose": "Working capital for dairy operations",
+        "limit": "Based on milk production and herd size",
+        "interest_rate": "7% with prompt repayment",
+        "benefits": [
+          "Easy access to credit",
+          "Flexible repayment",
+          "Insurance coverage",
+          "ATM facility"
+        ],
+        "eligibility": "Dairy farmers with regular milk production",
+        "contact": "Nearest bank branch"
+      },
+      "mudra_loan": {
+        "description": "Micro-finance for small dairy units",
+        "categories": {
+          "shishu": "Up to Rs. 50,000",
+          "kishore": "Rs. 50,000 to 5 lakhs",
+          "tarun": "Rs. 5 lakhs to 10 lakhs"
+        },
+        "interest_rate": "As per bank norms",
+        "collateral": "Not required for small loans",
+        "contact": "Banks, MFIs, NBFCs"
+      }
+    },
+    "insurance_schemes": {
+      "livestock_insurance": {
+        "description": "Insurance coverage for dairy animals",
+        "coverage": "Death due to disease, accident, natural calamity",
+        "sum_insured": "Market value of animal",
+        "premium": {
+          "general": "3-4% of sum insured",
+          "subsidy": "50% premium subsidy for small farmers"
+        },
+        "claim_process": [
+          "Immediate intimation to insurance company",
+          "Post-mortem by veterinarian",
+          "Submit claim documents",
+          "Settlement within 30 days"
+        ],
+        "eligibility": "All dairy farmers",
+        "contact": "Insurance companies, animal husbandry department"
+      },
+      "pradhan_mantri_fasal_bima_yojana": {
+        "description": "Crop insurance including fodder crops",
+        "coverage": "Fodder crops like maize, sorghum, berseem",
+        "premium": "Very low with high subsidy",
+        "benefits": "Protection against crop failure",
+        "contact": "Agriculture department, banks"
+      }
+    },
+    "subsidy_schemes": {
+      "feed_subsidy": {
+        "description": "Subsidized cattle feed and mineral mixture",
+        "subsidy": "20-30% on feed purchase",
+        "availability": "Through cooperatives and government outlets",
+        "contact": "Dairy cooperative, animal husbandry department"
+      },
+      "ai_subsidy": {
+        "description": "Free or subsidized artificial insemination",
+        "coverage": "AI service, quality semen",
+        "availability": "Government AI centers, mobile AI units",
+        "contact": "Nearest AI center, veterinary hospital"
+      },
+      "equipment_subsidy": {
+        "description": "Subsidy on dairy equipment",
+        "items": [
+          "Milking machines",
+          "Milk cans",
+          "Chaff cutters",
+          "Bulk milk coolers"
+        ],
+        "subsidy": "25-50% depending on category",
+        "contact": "Animal husbandry department"
+      }
+    },
+    "training_programs": {
+      "farmer_training": {
+        "description": "Skill development for dairy farmers",
+        "topics": [
+          "Scientific dairy farming",
+          "Breed management",
+          "Health management",
+          "Feed formulation",
+          "Milk quality"
+        ],
+        "duration": "1-5 days",
+        "cost": "Free or nominal",
+        "organizing_agencies": [
+          "KVK (Krishi Vigyan Kendra)",
+          "ICAR institutes",
+          "State animal husbandry department",
+          "NDDB"
+        ],
+        "benefits": "Certificate, training material, exposure visit"
+      },
+      "entrepreneur_development": {
+        "description": "Training for dairy entrepreneurship",
+        "topics": [
+          "Business planning",
+          "Financial management",
+          "Marketing",
+          "Value addition"
+        ],
+        "contact": "EDII, NDDB, state dairy federation"
+      }
+    },
+    "marketing_support": {
+      "dairy_cooperatives": {
+        "description": "Farmer-owned milk procurement and marketing",
+        "benefits": [
+          "Assured market for milk",
+          "Fair price",
+          "Daily payment",
+          "Input supply",
+          "Veterinary services"
+        ],
+        "examples": "Amul, Nandini, Verka, Vijaya",
+        "membership": "Open to all dairy farmers",
+        "contact": "Nearest dairy cooperative society"
+      },
+      "milk_procurement_centers": {
+        "description": "Government and private milk collection",
+        "services": [
+          "Milk testing",
+          "Quality-based payment",
+          "Cold chain facility"
+        ],
+        "contact": "District dairy development office"
+      }
+    },
+    "state_specific_schemes": {
+      "note": "Many states have additional schemes",
+      "examples": {
+        "gujarat": "Mukhyamantri Kisan Sahay Yojana",
+        "maharashtra": "Baliraja Krishi Yantra Anudan Yojana",
+        "punjab": "Pashudhan Vikas Yojana",
+        "haryana": "Pashudhan Bima Yojana"
+      },
+      "contact": "State animal husbandry department website"
+    },
+    "application_process": {
+      "general_steps": [
+        "Contact concerned department/bank",
+        "Obtain application form",
+        "Prepare required documents",
+        "Submit application",
+        "Follow up for approval",
+        "Implement project",
+        "Claim subsidy/benefits"
+      ],
+      "common_documents": [
+        "Identity proof (Aadhar card)",
+        "Address proof",
+        "Bank account details",
+        "Land documents (if applicable)",
+        "Caste certificate (for SC/ST benefits)",
+        "Project report (for loans)",
+        "Photographs"
+      ]
+    },
+    "helpline_contacts": {
+      "national": {
+        "dahd": "011-23070104",
+        "nddb": "02692-260148",
+        "nabard": "022-26539895"
+      },
+      "note": "Contact state animal husbandry department for state-specific schemes"
+    },
+    "source": "DAHD, NDDB, NABARD",
+    "advisory": "Scheme details and benefits may vary by state and time. Always verify current information from official sources. Beware of middlemen - most schemes can be accessed directly."
+  }
+}

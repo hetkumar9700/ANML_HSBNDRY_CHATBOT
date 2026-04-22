@@ -1,0 +1,301 @@
+{
+  "emergency_response": {
+    "language": "english",
+    "description": "Quick action guide for common emergencies",
+    "medical_emergencies": {
+      "bloat": {
+        "description": "Gas accumulation in rumen, life-threatening",
+        "causes": [
+          "Sudden access to lush legume pasture",
+          "Overeating of concentrate",
+          "Choking"
+        ],
+        "symptoms": [
+          "Severe swelling of left side",
+          "Difficulty breathing",
+          "Distress",
+          "Mouth breathing",
+          "Collapse"
+        ],
+        "immediate_action": [
+          "Keep animal standing",
+          "Call veterinarian immediately",
+          "If severe: Pass stomach tube (trained person only)",
+          "Massage left side",
+          "Walk animal slowly"
+        ],
+        "prevention": [
+          "Gradual introduction to lush pasture",
+          "Feed dry fodder before grazing",
+          "Avoid wet legume pasture",
+          "Controlled concentrate feeding"
+        ],
+        "urgency": "EXTREME - Minutes matter"
+      },
+      "choking": {
+        "description": "Foreign object stuck in esophagus",
+        "causes": [
+          "Whole vegetables/fruits",
+          "Large feed pieces",
+          "Plastic bags"
+        ],
+        "symptoms": [
+          "Sudden distress",
+          "Excessive salivation",
+          "Bloat developing",
+          "Repeated swallowing attempts",
+          "Extended neck"
+        ],
+        "immediate_action": [
+          "Call veterinarian immediately",
+          "Do not give anything by mouth",
+          "Keep animal calm",
+          "If object visible in mouth, try gentle removal",
+          "Monitor for bloat"
+        ],
+        "urgency": "EXTREME - Can cause bloat"
+      },
+      "dystocia": {
+        "description": "Difficult calving requiring assistance",
+        "signs": [
+          "No progress for 2 hours after water bag",
+          "Only one leg visible",
+          "Head turned back",
+          "Breech presentation",
+          "Weak labor"
+        ],
+        "immediate_action": [
+          "Call veterinarian immediately",
+          "Do not pull excessively",
+          "Ensure clean environment",
+          "Lubricate birth canal if attempting",
+          "Pull only during contractions"
+        ],
+        "when_not_to_intervene": [
+          "If presentation is abnormal",
+          "If calf is too large",
+          "If mother is exhausted",
+          "If you are not trained"
+        ],
+        "urgency": "HIGH - Both lives at risk"
+      },
+      "milk_fever": {
+        "description": "Calcium deficiency, animal unable to stand",
+        "symptoms": [
+          "Occurs within 72 hours of calving",
+          "Unable to stand",
+          "Cold ears and legs",
+          "S-shaped neck",
+          "Unconscious"
+        ],
+        "immediate_action": [
+          "Call veterinarian IMMEDIATELY",
+          "Keep animal warm (blankets)",
+          "Prop up on chest (not flat)",
+          "Turn animal every 2 hours",
+          "Do not give anything by mouth if unconscious"
+        ],
+        "treatment": "Only veterinarian can give IV calcium",
+        "urgency": "EXTREME - Can die within hours"
+      },
+      "snake_bite": {
+        "description": "Venomous snake bite",
+        "symptoms": [
+          "Sudden swelling",
+          "Pain",
+          "Fang marks",
+          "Difficulty breathing",
+          "Collapse"
+        ],
+        "immediate_action": [
+          "Call veterinarian immediately",
+          "Keep animal calm and still",
+          "Do not cut or suck wound",
+          "Cold compress on bite area",
+          "Note snake description if possible"
+        ],
+        "urgency": "EXTREME"
+      },
+      "poisoning": {
+        "description": "Toxic plant or chemical ingestion",
+        "symptoms": [
+          "Sudden illness",
+          "Salivation",
+          "Diarrhea",
+          "Tremors",
+          "Difficulty breathing"
+        ],
+        "immediate_action": [
+          "Call veterinarian immediately",
+          "Identify poison source if possible",
+          "Remove from source",
+          "Do not give anything without vet advice",
+          "Keep sample of suspected poison"
+        ],
+        "urgency": "EXTREME"
+      }
+    },
+    "injury_emergencies": {
+      "severe_bleeding": {
+        "immediate_action": [
+          "Apply direct pressure with clean cloth",
+          "Elevate if possible",
+          "Do not remove cloth if soaked, add more",
+          "Call veterinarian",
+          "Keep animal calm"
+        ],
+        "urgency": "HIGH"
+      },
+      "fracture": {
+        "symptoms": [
+          "Severe lameness",
+          "Swelling",
+          "Abnormal position",
+          "Unable to bear weight"
+        ],
+        "immediate_action": [
+          "Do not move animal unnecessarily",
+          "Call veterinarian",
+          "Provide support if needed",
+          "Keep calm and comfortable"
+        ],
+        "urgency": "HIGH"
+      },
+      "eye_injury": {
+        "immediate_action": [
+          "Flush with clean water",
+          "Cover with clean cloth",
+          "Prevent rubbing",
+          "Call veterinarian",
+          "Keep in dark place"
+        ],
+        "urgency": "MEDIUM-HIGH"
+      },
+      "teat_injury": {
+        "immediate_action": [
+          "Clean with antiseptic",
+          "Stop bleeding if any",
+          "Call veterinarian",
+          "Do not milk affected quarter without vet advice",
+          "Prevent infection"
+        ],
+        "urgency": "MEDIUM-HIGH"
+      }
+    },
+    "environmental_emergencies": {
+      "heat_stroke": {
+        "symptoms": [
+          "Excessive panting",
+          "High body temperature",
+          "Weakness",
+          "Collapse",
+          "Drooling"
+        ],
+        "immediate_action": [
+          "Move to shade immediately",
+          "Pour cool (not cold) water",
+          "Provide drinking water",
+          "Fan for air circulation",
+          "Call veterinarian if severe"
+        ],
+        "urgency": "HIGH"
+      },
+      "lightning_strike": {
+        "symptoms": [
+          "Sudden collapse",
+          "Burns",
+          "Unconscious",
+          "Irregular breathing"
+        ],
+        "immediate_action": [
+          "Ensure area is safe",
+          "Check breathing and pulse",
+          "Call veterinarian immediately",
+          "Artificial respiration if trained",
+          "Keep warm"
+        ],
+        "urgency": "EXTREME"
+      },
+      "drowning": {
+        "immediate_action": [
+          "Remove from water",
+          "Position head lower than body",
+          "Clear airway",
+          "Artificial respiration if needed",
+          "Call veterinarian"
+        ],
+        "urgency": "EXTREME"
+      }
+    },
+    "disease_outbreaks": {
+      "fmd_outbreak": {
+        "immediate_action": [
+          "Isolate affected animals immediately",
+          "Report to veterinary authorities",
+          "Stop all animal movement",
+          "Disinfect premises",
+          "Quarantine farm",
+          "Follow official instructions"
+        ],
+        "urgency": "HIGH - Notifiable disease"
+      },
+      "sudden_death": {
+        "immediate_action": [
+          "Do not touch carcass without protection",
+          "Isolate area",
+          "Call veterinarian immediately",
+          "Report to authorities",
+          "Do not dispose without permission",
+          "Suspect anthrax or other serious disease"
+        ],
+        "urgency": "EXTREME - Public health risk"
+      }
+    },
+    "emergency_contacts": {
+      "primary": {
+        "local_veterinarian": "Keep number readily available",
+        "nearest_veterinary_hospital": "24-hour facility",
+        "ai_technician": "For breeding emergencies"
+      },
+      "secondary": {
+        "district_animal_husbandry_office": "For disease outbreaks",
+        "state_helpline": "Varies by state",
+        "national_helpline": "1962 (Kisan Call Center)"
+      }
+    },
+    "emergency_kit": {
+      "description": "Basic supplies to keep on farm",
+      "items": [
+        "Clean cloths and bandages",
+        "Antiseptic solution (Dettol, Savlon)",
+        "Thermometer",
+        "Torch",
+        "Rope",
+        "Gloves",
+        "Scissors",
+        "Tincture iodine",
+        "Cotton",
+        "Emergency contact numbers"
+      ],
+      "medicines": "Only as prescribed by veterinarian"
+    },
+    "general_principles": {
+      "stay_calm": "Your calmness helps the animal",
+      "call_expert": "Don't delay calling veterinarian",
+      "first_aid_only": "Do only what you are trained for",
+      "safety_first": "Protect yourself and others",
+      "document": "Note time, symptoms, actions taken",
+      "follow_up": "Complete treatment as advised"
+    },
+    "what_not_to_do": [
+      "Do not give medicines without veterinary advice",
+      "Do not attempt complex procedures",
+      "Do not delay calling veterinarian",
+      "Do not panic and stress the animal",
+      "Do not use home remedies for serious conditions",
+      "Do not move severely injured animals unnecessarily"
+    ],
+    "source": "ICAR, DAHD",
+    "advisory": "This is emergency first aid information only. Always consult veterinarian for proper diagnosis and treatment. Time is critical in emergencies - do not delay professional help."
+  }
+}

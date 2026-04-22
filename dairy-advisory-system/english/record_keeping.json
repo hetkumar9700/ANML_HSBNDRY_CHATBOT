@@ -1,0 +1,282 @@
+{
+  "record_keeping": {
+    "language": "english",
+    "description": "Systematic record keeping for efficient dairy farm management",
+    "importance": [
+      "Track individual animal performance",
+      "Make informed management decisions",
+      "Identify problems early",
+      "Plan breeding program",
+      "Calculate profitability",
+      "Loan and insurance documentation",
+      "Genetic improvement"
+    ],
+    "types_of_records": {
+      "animal_identification": {
+        "description": "Unique identification for each animal",
+        "methods": [
+          "Ear tags (most common)",
+          "Tattoo",
+          "Branding (hot/cold)",
+          "Microchip",
+          "Photographs"
+        ],
+        "information": [
+          "Animal ID number",
+          "Name (if any)",
+          "Date of birth",
+          "Breed",
+          "Sex",
+          "Color and markings",
+          "Sire and dam details",
+          "Source (born/purchased)"
+        ]
+      },
+      "production_records": {
+        "daily_milk_record": {
+          "information": [
+            "Date",
+            "Animal ID",
+            "Morning milk (liters)",
+            "Evening milk (liters)",
+            "Total daily milk",
+            "Fat % (if tested)",
+            "Any abnormality"
+          ],
+          "frequency": "Daily",
+          "use": "Monitor production, detect problems, payment calculation"
+        },
+        "lactation_record": {
+          "information": [
+            "Lactation number",
+            "Calving date",
+            "Peak yield and date",
+            "Total lactation yield",
+            "Lactation length (days)",
+            "Average daily yield",
+            "Dry date"
+          ],
+          "use": "Evaluate animal performance, breeding decisions"
+        }
+      },
+      "reproduction_records": {
+        "breeding_record": {
+          "information": [
+            "Date of heat",
+            "Date of AI/natural service",
+            "Bull/semen ID",
+            "AI technician name",
+            "Repeat breeding (if any)"
+          ]
+        },
+        "pregnancy_record": {
+          "information": [
+            "Pregnancy diagnosis date",
+            "Result (pregnant/not pregnant)",
+            "Expected calving date",
+            "Dry off date"
+          ]
+        },
+        "calving_record": {
+          "information": [
+            "Actual calving date",
+            "Calving ease (normal/assisted)",
+            "Calf sex",
+            "Calf birth weight",
+            "Calf ID",
+            "Any complications",
+            "Placenta expulsion time"
+          ]
+        },
+        "calving_interval": {
+          "calculation": "Days between two consecutive calvings",
+          "ideal": "365-400 days",
+          "use": "Reproductive efficiency indicator"
+        }
+      },
+      "health_records": {
+        "vaccination_record": {
+          "information": [
+            "Date",
+            "Vaccine name",
+            "Dose",
+            "Route",
+            "Next due date",
+            "Batch number"
+          ]
+        },
+        "deworming_record": {
+          "information": [
+            "Date",
+            "Medicine name",
+            "Dose",
+            "Next due date"
+          ]
+        },
+        "disease_treatment": {
+          "information": [
+            "Date",
+            "Symptoms observed",
+            "Diagnosis",
+            "Treatment given",
+            "Veterinarian name",
+            "Cost",
+            "Outcome",
+            "Milk withholding period"
+          ]
+        }
+      },
+      "feeding_records": {
+        "information": [
+          "Date",
+          "Green fodder quantity",
+          "Dry fodder quantity",
+          "Concentrate quantity",
+          "Mineral mixture",
+          "Any special feed",
+          "Cost"
+        ],
+        "use": "Monitor feeding cost, adjust rations"
+      },
+      "financial_records": {
+        "income": {
+          "milk_sales": [
+            "Date",
+            "Quantity sold",
+            "Rate per liter",
+            "Total amount",
+            "Buyer name"
+          ],
+          "animal_sales": "Sale of animals, calves",
+          "dung_sales": "Manure, biogas slurry",
+          "other": "Any other income"
+        },
+        "expenses": {
+          "feed_cost": "Daily/monthly feed expenses",
+          "veterinary": "Medicine, treatment, AI charges",
+          "labor": "Hired labor cost",
+          "utilities": "Electricity, water",
+          "maintenance": "Shed, equipment repair",
+          "insurance": "Premium paid",
+          "miscellaneous": "Other expenses"
+        },
+        "profit_calculation": {
+          "formula": "Total income - Total expenses",
+          "frequency": "Monthly, yearly",
+          "per_animal": "Profit per animal"
+        }
+      },
+      "inventory_records": {
+        "animals": "Number by category (milking, dry, pregnant, calves)",
+        "feed_stock": "Quantity of feed available",
+        "medicine_stock": "Medicines and vaccines",
+        "equipment": "List of equipment and condition"
+      }
+    },
+    "record_keeping_methods": {
+      "manual_registers": {
+        "description": "Traditional paper-based records",
+        "advantages": [
+          "Simple",
+          "No technology needed",
+          "Low cost",
+          "Accessible"
+        ],
+        "disadvantages": [
+          "Time consuming",
+          "Difficult to analyze",
+          "Risk of loss/damage",
+          "Space requirement"
+        ]
+      },
+      "computer_software": {
+        "description": "Digital record keeping",
+        "advantages": [
+          "Easy data entry",
+          "Automatic calculations",
+          "Reports generation",
+          "Data backup",
+          "Analysis tools"
+        ],
+        "examples": "Excel, specialized dairy software",
+        "requirement": "Computer, basic training"
+      },
+      "mobile_apps": {
+        "description": "Smartphone-based recording",
+        "advantages": [
+          "Record anywhere",
+          "Cloud backup",
+          "Reminders",
+          "Easy sharing",
+          "Photo attachment"
+        ],
+        "examples": "Various dairy management apps available",
+        "requirement": "Smartphone, internet"
+      }
+    },
+    "key_performance_indicators": {
+      "milk_production": {
+        "average_daily_yield": "Total milk / number of animals",
+        "lactation_yield": "Total milk in one lactation",
+        "peak_yield": "Maximum daily yield",
+        "persistency": "Maintenance of production"
+      },
+      "reproduction": {
+        "calving_interval": "Ideal 12-13 months",
+        "age_at_first_calving": "Ideal 24-30 months",
+        "conception_rate": "Pregnancies / total AI × 100",
+        "services_per_conception": "Ideal 1.5-2"
+      },
+      "economics": {
+        "milk_income_per_animal": "Annual milk income / animals",
+        "feed_cost_per_liter": "Feed cost / milk produced",
+        "profit_per_animal": "Net profit / number of animals",
+        "return_on_investment": "Profit / investment × 100"
+      },
+      "health": {
+        "disease_incidence": "Number of disease cases",
+        "mortality_rate": "Deaths / total animals × 100",
+        "calf_mortality": "Calf deaths / calves born × 100"
+      }
+    },
+    "data_analysis": {
+      "monthly_review": [
+        "Compare with previous month",
+        "Identify trends",
+        "Check targets",
+        "Plan corrective actions"
+      ],
+      "annual_review": [
+        "Overall performance",
+        "Profitability analysis",
+        "Best and worst performers",
+        "Future planning"
+      ]
+    },
+    "record_maintenance": {
+      "regular_updating": "Record daily without fail",
+      "accuracy": "Ensure correct data entry",
+      "backup": "Keep backup of digital records",
+      "storage": "Safe storage of paper records",
+      "retention": "Keep records for at least 5 years"
+    },
+    "common_mistakes": [
+      "Irregular recording",
+      "Incomplete information",
+      "No backup",
+      "Not using data for decisions",
+      "Too complicated system",
+      "No analysis"
+    ],
+    "getting_started": {
+      "step_1": "Start with basic records (milk, breeding)",
+      "step_2": "Add health and feeding records",
+      "step_3": "Include financial records",
+      "step_4": "Choose suitable method (paper/digital)",
+      "step_5": "Be consistent",
+      "step_6": "Review and use data regularly"
+    },
+    "source": "ICAR, NDDB",
+    "advisory": "Good records are foundation of successful dairy farming. Start simple and be consistent. Use records for decision making, not just documentation. Seek help from extension workers for record analysis."
+  }
+}

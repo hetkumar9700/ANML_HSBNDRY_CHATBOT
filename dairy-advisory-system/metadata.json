@@ -1,0 +1,46 @@
+{
+  "system": {
+    "name": "Dairy Farmer Support Chatbot",
+    "version": "5.0.0",
+    "type": "Ultra Professional",
+    "scope": ["Cow", "Buffalo"],
+    "timestamp": "2026-02-17T00:00:00Z",
+    "languages": ["english", "hindi", "gujarati"],
+    "compliance": {
+      "medical_disclaimer": "This system does not provide medical dosages. Always consult a licensed veterinarian for treatment.",
+      "data_sources": ["DAHD", "NDDB", "ICAR", "NABARD", "APEDA", "IGFRI", "MNRE"],
+      "advisory_note": "All information is for educational purposes. Professional veterinary consultation is mandatory for diagnosis and treatment."
+    },
+    "modules": [
+      "breed_information",
+      "calf_management",
+      "reproduction",
+      "disease_management",
+      "nutrition_minerals",
+      "scientific_housing",
+      "waste_management",
+      "milk_production_testing",
+      "milk_quality_economics",
+      "record_keeping",
+      "government_schemes",
+      "fodder_production",
+      "insurance_loans",
+      "emergency_response",
+      "seasonal_management",
+      "organic_dairy_farming",
+      "intent_detection",
+      "calculation_engine",
+      "chatbot_integration"
+    ],
+    "statistics": {
+      "total_modules": 18,
+      "english_modules": 16,
+      "hindi_modules": 1,
+      "gujarati_modules": 1,
+      "total_diseases_covered": 7,
+      "total_breeds_covered": 8,
+      "government_schemes": 10,
+      "emergency_scenarios": 15
+    }
+  }
+}

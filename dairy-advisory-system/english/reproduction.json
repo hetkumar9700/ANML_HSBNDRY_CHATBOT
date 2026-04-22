@@ -1,0 +1,232 @@
+{
+  "reproduction": {
+    "language": "english",
+    "heat_detection": {
+      "description": "Identifying the right time for breeding is crucial for successful conception",
+      "heat_cycle": "Occurs every 18-24 days (average 21 days)",
+      "duration": "12-18 hours in cows, 18-24 hours in buffaloes",
+      "signs": {
+        "primary": [
+          "Standing to be mounted by other animals",
+          "Mounting other animals",
+          "Restlessness and bellowing",
+          "Reduced feed intake",
+          "Frequent urination",
+          "Clear mucus discharge from vulva",
+          "Swollen and reddish vulva"
+        ],
+        "secondary": [
+          "Sniffing other animals",
+          "Chin resting on other animals",
+          "Tail raising",
+          "Reduced milk yield on heat day"
+        ]
+      },
+      "best_time_for_ai": {
+        "cows": "12-18 hours after first signs of heat",
+        "buffaloes": "Mid to late heat period",
+        "rule": "AM-PM rule - Heat in morning, breed in evening; Heat in evening, breed next morning"
+      },
+      "silent_heat": {
+        "description": "Heat without visible signs, common in buffaloes",
+        "detection": "Close observation, teaser bull, heat detection aids",
+        "management": "Regular monitoring, maintain records"
+      }
+    },
+    "artificial_insemination": {
+      "description": "Breeding through artificial means using quality semen",
+      "advantages": [
+        "Use of superior bulls",
+        "Disease prevention",
+        "Cost effective",
+        "Genetic improvement",
+        "Breeding records maintenance",
+        "No need to maintain bull"
+      ],
+      "procedure": {
+        "preparation": "Clean the animal, restrain properly",
+        "timing": "Follow AM-PM rule",
+        "technique": "Done by trained AI technician only",
+        "post_ai_care": "Keep animal calm, avoid stress"
+      },
+      "semen_selection": {
+        "factors": [
+          "Breed of animal",
+          "Production goals",
+          "Bull's genetic merit",
+          "Proven bull vs young bull",
+          "Sex-sorted semen option"
+        ],
+        "sources": "Government AI centers, NDDB, private companies"
+      },
+      "success_factors": [
+        "Accurate heat detection",
+        "Proper timing of AI",
+        "Quality semen",
+        "Skilled technician",
+        "Animal health and nutrition",
+        "Stress-free environment"
+      ]
+    },
+    "pregnancy_diagnosis": {
+      "description": "Confirming pregnancy to manage animal properly",
+      "methods": {
+        "rectal_palpation": {
+          "timing": "45-60 days after AI",
+          "accuracy": "High if done by expert",
+          "done_by": "Veterinarian only"
+        },
+        "non_return_to_heat": {
+          "timing": "21 days after AI",
+          "accuracy": "Indicative only, not confirmatory",
+          "note": "Animal not showing heat doesn't always mean pregnant"
+        },
+        "milk_progesterone_test": {
+          "timing": "21-24 days after AI",
+          "accuracy": "Good",
+          "advantage": "Early detection, non-invasive"
+        },
+        "ultrasound": {
+          "timing": "30 days onwards",
+          "accuracy": "Very high",
+          "advantage": "Early and accurate"
+        }
+      },
+      "importance": [
+        "Early detection of non-pregnant animals",
+        "Proper feeding management",
+        "Dry period planning",
+        "Calving preparation"
+      ]
+    },
+    "pregnancy_management": {
+      "description": "Care during 9-month pregnancy period (280-285 days)",
+      "first_6_months": {
+        "feeding": "Normal maintenance feeding",
+        "work": "Light work can continue",
+        "care": "Avoid stress and injuries",
+        "deworming": "Safe dewormers only"
+      },
+      "last_3_months": {
+        "feeding": "Increase concentrate by 1-2 kg",
+        "minerals": "Ensure adequate calcium-phosphorus",
+        "exercise": "Regular but gentle",
+        "avoid": "Slippery floors, overcrowding, stress"
+      },
+      "dry_period": {
+        "description": "Rest period before calving, essential for udder regeneration",
+        "duration": "60 days (2 months) before expected calving",
+        "drying_off": "Abrupt method - stop milking completely",
+        "feeding": "Maintenance ration, increase in last 2 weeks",
+        "care": "Monitor udder, prevent mastitis",
+        "vaccination": "FMD, HS as per schedule"
+      },
+      "pre_calving": {
+        "signs": "Udder enlargement, relaxation of pelvic ligaments, mucus discharge",
+        "preparation": "Clean calving area, emergency contacts ready",
+        "monitoring": "Close observation 24-48 hours before"
+      }
+    },
+    "calving_management": {
+      "description": "Process of giving birth and immediate care",
+      "normal_calving": {
+        "stages": {
+          "stage_1": "Preparation phase - 2-6 hours, restlessness",
+          "stage_2": "Expulsion phase - 30 minutes to 2 hours",
+          "stage_3": "Placenta expulsion - within 6-8 hours"
+        },
+        "normal_presentation": "Front feet first with head between them"
+      },
+      "assistance": {
+        "when_needed": [
+          "No progress for 2 hours in stage 2",
+          "Abnormal presentation",
+          "Weak labor pains",
+          "Large calf"
+        ],
+        "call_veterinarian": "Immediately if complications suspected",
+        "never_do": "Excessive force, pulling without lubrication"
+      },
+      "post_calving_care": {
+        "mother": [
+          "Offer warm water with jaggery and salt",
+          "Light, easily digestible feed",
+          "Monitor for retained placenta (>12 hours)",
+          "Check for milk fever symptoms",
+          "Gradual increase in concentrate feeding",
+          "Monitor udder for mastitis"
+        ],
+        "calf": [
+          "Clear mucus from nose and mouth",
+          "Ensure breathing",
+          "Navel cord treatment with iodine",
+          "Colostrum within 1 hour",
+          "Keep warm and dry"
+        ]
+      },
+      "complications": {
+        "retained_placenta": {
+          "description": "Placenta not expelled within 12 hours",
+          "management": "Veterinary treatment, antibiotics, supportive care",
+          "prevention": "Proper nutrition, selenium-vitamin E supplementation"
+        },
+        "uterine_prolapse": {
+          "description": "Uterus comes out after calving",
+          "management": "Emergency - call veterinarian immediately",
+          "first_aid": "Keep clean, cover with wet cloth, prevent animal from lying"
+        }
+      }
+    },
+    "repeat_breeding": {
+      "description": "Animal comes in heat regularly but doesn't conceive",
+      "causes": [
+        "Nutritional deficiency (especially minerals)",
+        "Uterine infection",
+        "Hormonal imbalance",
+        "Poor heat detection",
+        "Wrong timing of AI",
+        "Poor quality semen",
+        "Anatomical defects"
+      ],
+      "management": [
+        "Veterinary examination",
+        "Nutritional correction",
+        "Mineral supplementation",
+        "Treatment of infections",
+        "Proper heat detection",
+        "Correct timing of AI"
+      ],
+      "prevention": [
+        "Balanced nutrition",
+        "Regular mineral supplementation",
+        "Proper post-calving care",
+        "Hygiene during calving",
+        "Timely treatment of reproductive disorders"
+      ]
+    },
+    "breeding_records": {
+      "importance": "Essential for efficient reproductive management",
+      "information_to_record": [
+        "Animal identification",
+        "Date of heat",
+        "Date of AI/natural service",
+        "Bull/semen used",
+        "AI technician name",
+        "Pregnancy diagnosis date and result",
+        "Expected calving date",
+        "Actual calving date",
+        "Calf details (sex, weight)",
+        "Any complications"
+      ],
+      "benefits": [
+        "Track reproductive performance",
+        "Identify problem animals",
+        "Plan breeding program",
+        "Calculate calving interval",
+        "Genetic records"
+      ]
+    },
+    "source": "ICAR, NDDB, DAHD",
+    "advisory": "Reproductive management requires professional expertise. Always consult veterinarian for pregnancy diagnosis, difficult calving, and reproductive disorders. Do not attempt complicated procedures yourself."
+  }
+}

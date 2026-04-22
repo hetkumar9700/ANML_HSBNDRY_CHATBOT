@@ -1,0 +1,147 @@
+{
+  "frequently_asked_questions": {
+    "language": "english",
+    "description": "Common questions asked by dairy farmers with quick answers",
+    "production_related": {
+      "q1": {
+        "question": "How much milk should a cow give per day?",
+        "answer": "It depends on breed:\n- Indigenous breeds (Gir, Sahiwal): 10-15 liters/day\n- Crossbred (HF cross): 15-25 liters/day\n- Buffaloes (Murrah): 12-18 liters/day\n\nFactors: Breed, lactation stage, feeding, health, management",
+        "related_topics": ["breed_information", "nutrition"]
+      },
+      "q2": {
+        "question": "Why is my cow's milk production decreasing?",
+        "answer": "Common reasons:\n1. Inadequate or poor quality feed\n2. Mastitis or other health issues\n3. Heat stress\n4. Pregnancy (late stage)\n5. Approaching dry period\n6. Mineral deficiency\n7. Stress or poor management\n\nAction: Check feed, examine udder, consult veterinarian",
+        "related_topics": ["nutrition", "disease_management", "milk_production"]
+      },
+      "q3": {
+        "question": "When does a cow give maximum milk?",
+        "answer": "Peak milk production occurs:\n- 4-6 weeks after calving\n- Then gradually declines throughout lactation\n- Lactation typically lasts 300 days\n- Followed by 60-day dry period\n\nProper feeding during peak period is crucial",
+        "related_topics": ["milk_production", "nutrition"]
+      },
+      "q4": {
+        "question": "How to increase milk production?",
+        "answer": "Key strategies:\n1. Balanced nutrition (adequate energy, protein, minerals)\n2. Quality green and dry fodder\n3. Adequate clean water (60-80 liters/day)\n4. Good health management\n5. Proper milking technique\n6. Stress-free environment\n7. Breed improvement through AI\n8. Regular deworming and vaccination",
+        "related_topics": ["nutrition", "milk_production", "health"]
+      }
+    },
+    "feeding_related": {
+      "q5": {
+        "question": "What should I feed my cow daily?",
+        "answer": "For milking cow:\n- Green fodder: 25-30 kg\n- Dry fodder: 5-6 kg\n- Concentrate: 1 kg per 2.5 liters milk\n- Mineral mixture: 50 grams\n- Salt: 30-50 grams\n- Water: 60-80 liters\n\nFeed 3-4 times daily. Adjust based on milk yield",
+        "related_topics": ["nutrition"]
+      },
+      "q6": {
+        "question": "Is mineral mixture necessary?",
+        "answer": "YES, absolutely essential!\n\nBenefits:\n- Improves milk production\n- Better reproduction\n- Prevents deficiency diseases\n- Stronger bones\n- Better immunity\n\nDosage: 50 grams per day for milking animals\n\nDeficiency signs: Reduced milk, repeat breeding, pica (eating soil)",
+        "related_topics": ["nutrition"]
+      },
+      "q7": {
+        "question": "Can I feed only dry fodder without green fodder?",
+        "answer": "NOT recommended!\n\nGreen fodder provides:\n- Vitamins (especially A, E)\n- Minerals\n- Moisture\n- Better palatability\n- Milk fat percentage\n\nWithout green fodder:\n- Milk production drops\n- Vitamin deficiency\n- Reproductive problems\n- Higher feed cost\n\nMinimum: 25-30 kg green fodder daily for milking animals",
+        "related_topics": ["nutrition", "fodder_production"]
+      },
+      "q8": {
+        "question": "How much water should a cow drink?",
+        "answer": "Water requirements:\n- Milking cow: 60-80 liters/day\n- Milking buffalo: 80-100 liters/day\n- Dry animals: 40-50 liters/day\n\nImportant:\n- 87% of milk is water\n- Provide clean, fresh water 24/7\n- Change water 2-3 times daily\n- More in summer\n- Immediate milk drop if water shortage",
+        "related_topics": ["nutrition", "milk_production"]
+      }
+    },
+    "health_related": {
+      "q9": {
+        "question": "How often should I vaccinate my animals?",
+        "answer": "Essential vaccinations:\n\n1. FMD (Foot & Mouth Disease)\n   - Every 6 months\n   - Most important\n\n2. HS (Hemorrhagic Septicemia)\n   - Annual, before monsoon\n\n3. BQ (Black Quarter)\n   - Annual, before monsoon\n   - For animals 6 months onwards\n\n4. Brucellosis\n   - Female calves 4-8 months (one time)\n\nContact veterinarian for schedule",
+        "related_topics": ["disease_management", "health"]
+      },
+      "q10": {
+        "question": "How often should I deworm my animals?",
+        "answer": "Deworming schedule:\n- Every 3 months (quarterly)\n- All animals above 3 months age\n- Use broad-spectrum dewormer\n- Rotate dewormer types\n\nSigns of worm infestation:\n- Poor growth\n- Dull coat\n- Reduced milk\n- Diarrhea\n- Pot belly\n\nConsult veterinarian for medicine selection",
+        "related_topics": ["health", "calf_management"]
+      },
+      "q11": {
+        "question": "What is mastitis and how to prevent it?",
+        "answer": "Mastitis = Udder inflammation\n\nSigns:\n- Swollen, hot udder\n- Reduced milk\n- Clots in milk\n- Pain during milking\n\nPrevention (Most Important):\n1. Clean milking hygiene\n2. Teat dipping after milking\n3. Clean, dry bedding\n4. Proper milking technique\n5. Dry cow therapy\n6. Regular CMT testing\n\nTreatment: Consult veterinarian immediately\n\nMastitis is #1 cause of milk loss!",
+        "related_topics": ["disease_management", "milk_production"]
+      },
+      "q12": {
+        "question": "My animal is not eating. What should I do?",
+        "answer": "Loss of appetite can indicate:\n1. Fever/infection\n2. Digestive problem\n3. Pain somewhere\n4. Poisoning\n5. Stress\n\nImmediate actions:\n1. Check body temperature (normal: 101-102°F)\n2. Check for other symptoms\n3. Offer fresh water\n4. Check feed quality\n5. Consult veterinarian if continues >24 hours\n\nDon't wait if:\n- High fever\n- Severe diarrhea\n- Difficulty breathing\n- Pregnant animal\n\nCall veterinarian immediately!",
+        "related_topics": ["emergency_response", "health"]
+      }
+    },
+    "breeding_related": {
+      "q13": {
+        "question": "When should I breed my cow after calving?",
+        "answer": "Ideal breeding time:\n- 60-90 days after calving\n- After uterus recovers completely\n- When animal shows clear heat signs\n\nTarget:\n- Calving interval: 12-13 months\n- One calf per year\n\nDon't breed:\n- Before 60 days (uterus not ready)\n- If animal is sick\n- If body condition is poor\n\nEarly breeding = reproductive problems",
+        "related_topics": ["reproduction"]
+      },
+      "q14": {
+        "question": "How to know if my cow is in heat?",
+        "answer": "Clear heat signs:\n1. Standing still when mounted by others (most reliable)\n2. Mounting other animals\n3. Restlessness, bellowing\n4. Reduced feed intake\n5. Clear mucus discharge\n6. Swollen, reddish vulva\n7. Frequent urination\n\nBest time for AI:\n- AM-PM rule\n- Heat in morning → breed in evening\n- Heat in evening → breed next morning\n\nBuffaloes: Often show silent heat, need close observation",
+        "related_topics": ["reproduction"]
+      },
+      "q15": {
+        "question": "My animal is not conceiving. What to do?",
+        "answer": "Repeat breeding causes:\n1. Nutritional deficiency (minerals)\n2. Uterine infection\n3. Hormonal imbalance\n4. Wrong timing of AI\n5. Poor quality semen\n6. Heat detection error\n\nSolutions:\n1. Veterinary examination\n2. Improve nutrition (especially minerals)\n3. Treat infections\n4. Accurate heat detection\n5. Proper AI timing\n6. Use quality semen\n\nIf not conceiving after 3 services, consult veterinarian",
+        "related_topics": ["reproduction", "nutrition"]
+      },
+      "q16": {
+        "question": "How long is the pregnancy period?",
+        "answer": "Pregnancy duration:\n- Cows: 280-285 days (9 months)\n- Buffaloes: 300-310 days (10 months)\n\nDry period:\n- Stop milking 60 days before expected calving\n- Essential for udder regeneration\n- Prepare for next lactation\n\nPregnancy care:\n- Normal feeding first 6 months\n- Increase feeding last 3 months\n- Extra minerals\n- Avoid stress\n- Regular monitoring",
+        "related_topics": ["reproduction", "calf_management"]
+      }
+    },
+    "calf_related": {
+      "q17": {
+        "question": "How much colostrum should I give to newborn calf?",
+        "answer": "Colostrum = First milk (MOST CRITICAL)\n\nTiming: Within 1 hour of birth (MUST)\n\nQuantity:\n- 10% of body weight\n- Example: 40 kg calf = 4 liters\n- Divide into 2-3 feedings in first 6 hours\n\nDuration: First 3 days\n\nWhy critical:\n- Provides immunity (no immunity at birth)\n- Prevents diseases\n- Laxative effect\n- Rich nutrition\n\nNo colostrum = High mortality risk\n\nCan store frozen colostrum for emergencies",
+        "related_topics": ["calf_management"]
+      },
+      "q18": {
+        "question": "When can I wean my calf?",
+        "answer": "Weaning age:\n- 3 months OR\n- 75 kg body weight\n- Whichever comes first\n\nBefore weaning, ensure:\n- Calf eating 1-1.5 kg calf starter daily\n- Eating green and dry fodder\n- Healthy and active\n- Good body condition\n\nWeaning process:\n- Gradual (reduce milk over 1-2 weeks)\n- Don't stop suddenly\n- Ensure adequate solid feed\n\nEarly weaning benefits:\n- Reduces milk feeding cost\n- Better rumen development\n- Faster growth",
+        "related_topics": ["calf_management"]
+      },
+      "q19": {
+        "question": "My calf has diarrhea. What should I do?",
+        "answer": "Calf diarrhea = Common but serious\n\nImmediate actions:\n1. Continue milk feeding (reduce quantity)\n2. Give ORS (Oral Rehydration Solution)\n3. Keep calf warm and clean\n4. Isolate from other calves\n5. Consult veterinarian\n\nPrevention:\n- Adequate colostrum\n- Clean feeding equipment\n- Hygienic housing\n- Proper milk quantity\n- Clean water\n\nDon't:\n- Stop milk completely\n- Delay treatment\n- Use human medicines\n\nSevere diarrhea can kill calf in 24 hours!",
+        "related_topics": ["calf_management", "emergency_response"]
+      }
+    },
+    "economics_related": {
+      "q20": {
+        "question": "Is dairy farming profitable?",
+        "answer": "YES, if managed properly!\n\nProfit factors:\n1. Milk yield (higher = better)\n2. Milk price\n3. Feed cost (60-70% of total cost)\n4. Health management\n5. Reproduction efficiency\n\nTypical returns:\n- Small dairy (5 animals): ₹30,000-50,000/month\n- Investment recovery: 2-3 years\n- ROI: 20-30% annually\n\nSuccess keys:\n- Good breed selection\n- Proper feeding\n- Health management\n- Record keeping\n- Market linkage\n\nGrow own fodder to reduce costs!",
+        "related_topics": ["economics", "milk_production"]
+      },
+      "q21": {
+        "question": "How much does it cost to maintain one cow?",
+        "answer": "Monthly cost per cow:\n\n1. Feed cost: ₹6,000-8,000 (60-70%)\n   - Green fodder: ₹1,500-2,000\n   - Dry fodder: ₹1,000-1,500\n   - Concentrate: ₹3,000-4,000\n   - Minerals: ₹200-300\n\n2. Veterinary: ₹500-800\n3. Labor: ₹1,000-1,500\n4. Utilities: ₹300-500\n5. Miscellaneous: ₹500-700\n\nTotal: ₹8,000-12,000/month\n\nIncome (15 liters @ ₹45): ₹20,250/month\nProfit: ₹8,000-12,000/month\n\nGrow own fodder to reduce feed cost by 50%!",
+        "related_topics": ["economics", "nutrition"]
+      },
+      "q22": {
+        "question": "What government loans are available for dairy?",
+        "answer": "Major loan schemes:\n\n1. NABARD Dairy Loan\n   - Up to ₹10 lakhs\n   - 25-33% subsidy\n   - 5-7 years repayment\n\n2. Kisan Credit Card\n   - Based on herd size\n   - 7% interest\n   - Flexible repayment\n\n3. MUDRA Loan\n   - Up to ₹10 lakhs\n   - No collateral (small loans)\n\n4. Bank loans\n   - All nationalized banks\n   - Project-based\n\nDocuments needed:\n- Aadhar, PAN\n- Land documents\n- Project report\n- Bank statements\n\nContact: Nearest bank or NABARD office",
+        "related_topics": ["insurance_loans", "government_schemes"]
+      }
+    },
+    "general": {
+      "q23": {
+        "question": "Should I keep cow or buffalo?",
+        "answer": "Depends on your situation:\n\nCOW advantages:\n- Lower initial cost\n- Easier management\n- Better for hot climate\n- Faster growth\n- More breeds available\n\nBUFFALO advantages:\n- Higher milk yield\n- Higher fat content (7-8%)\n- Better price for milk\n- Longer productive life\n- More disease resistant\n\nConsider:\n- Local climate (buffalo needs water/wallowing)\n- Market preference\n- Your experience\n- Available resources\n\nBoth can be profitable with good management!",
+        "related_topics": ["breed_information"]
+      },
+      "q24": {
+        "question": "How to start dairy farming with limited money?",
+        "answer": "Start small, grow gradually:\n\nStep 1: Start with 2-3 animals\n- Buy from reliable source\n- Choose good breed\n- Ensure healthy animals\n\nStep 2: Basic infrastructure\n- Simple shed (₹15,000-20,000 per animal)\n- Basic equipment\n- Feed storage\n\nStep 3: Grow own fodder\n- Reduces 50% feed cost\n- 0.4 acre per animal\n\nStep 4: Get loan/subsidy\n- NABARD schemes\n- Bank loans\n- Government subsidies\n\nStep 5: Expand gradually\n- Reinvest profits\n- Add animals slowly\n- Improve infrastructure\n\nTotal initial: ₹2-3 lakhs for 2-3 animals\n\nKey: Start small, learn, then expand!",
+        "related_topics": ["economics", "insurance_loans"]
+      },
+      "q25": {
+        "question": "Where can I sell my milk?",
+        "answer": "Milk selling options:\n\n1. Dairy Cooperatives (BEST)\n   - Amul, Nandini, Verka, etc.\n   - Fair price\n   - Daily payment\n   - Quality-based payment\n   - Additional services\n\n2. Private Dairies\n   - Contract farming\n   - Assured market\n   - May offer inputs\n\n3. Direct Marketing\n   - Door-to-door\n   - Subscription model\n   - 30-40% higher price\n   - Need FSSAI license\n\n4. Local Market\n   - Milk vendors\n   - Sweet shops\n   - Restaurants\n\nRecommendation: Join cooperative for assured market and fair price",
+        "related_topics": ["economics", "milk_quality"]
+      }
+    },
+    "source": "ICAR, NDDB, DAHD, Farmer Experience",
+    "advisory": "These are general answers. Specific situations may require professional consultation. Always consult veterinarian for health issues and local experts for management advice."
+  }
+}

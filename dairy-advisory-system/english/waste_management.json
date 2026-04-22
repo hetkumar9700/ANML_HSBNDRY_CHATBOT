@@ -1,0 +1,192 @@
+{
+  "waste_management": {
+    "language": "english",
+    "description": "Scientific management of dairy farm waste for income and environment",
+    "types_of_waste": {
+      "solid_waste": "Dung, urine-soaked bedding, feed residues",
+      "liquid_waste": "Urine, wash water, milk spillage",
+      "quantity": "One adult animal produces 10-15 kg dung and 10-15 liters urine daily"
+    },
+    "dung_management": {
+      "biogas_production": {
+        "description": "Convert dung to cooking gas and organic manure",
+        "plant_size": {
+          "2_cubic_meter": "For 2-3 animals, family cooking",
+          "4_cubic_meter": "For 5-6 animals",
+          "6_cubic_meter": "For 8-10 animals"
+        },
+        "benefits": [
+          "Free cooking gas",
+          "Lighting",
+          "Organic manure (slurry)",
+          "Reduces firewood use",
+          "Clean environment",
+          "Reduces greenhouse gases"
+        ],
+        "cost": {
+          "2_cubic_meter": "Rs. 25,000-30,000",
+          "subsidy": "Available under MNRE schemes",
+          "payback": "2-3 years"
+        },
+        "maintenance": [
+          "Daily feeding of dung slurry",
+          "Remove slurry monthly",
+          "Check for gas leaks",
+          "Clean inlet/outlet"
+        ],
+        "gas_production": "1 kg dung produces 0.04 cubic meter gas"
+      },
+      "vermicompost": {
+        "description": "High-quality organic manure using earthworms",
+        "method": [
+          "Make bed of 10ft x 3ft x 2ft",
+          "Layer of crop residue at bottom",
+          "Add cow dung layer",
+          "Release earthworms (Eisenia fetida)",
+          "Cover with gunny bags",
+          "Maintain moisture",
+          "Ready in 45-60 days"
+        ],
+        "benefits": [
+          "Premium quality manure",
+          "Sells at Rs. 8-10 per kg",
+          "Improves soil health",
+          "Additional income"
+        ],
+        "production": "100 kg dung produces 30-40 kg vermicompost",
+        "worm_multiplication": "Worms multiply, can be sold"
+      },
+      "compost": {
+        "description": "Traditional composting of dung",
+        "method": [
+          "Collect dung in pit",
+          "Add crop residues, kitchen waste",
+          "Layer by layer",
+          "Maintain moisture",
+          "Turn every 15 days",
+          "Ready in 3-4 months"
+        ],
+        "use": "Apply to fields, kitchen garden",
+        "benefits": "Improves soil fertility, free manure"
+      },
+      "dung_cakes": {
+        "description": "Traditional fuel in rural areas",
+        "making": "Mix dung with straw, make cakes, sun dry",
+        "use": "Cooking fuel",
+        "income": "Can be sold in rural markets"
+      }
+    },
+    "urine_management": {
+      "collection": {
+        "method": "Sloped floor with drain to collection tank",
+        "storage": "Underground tank or drums",
+        "quantity": "10-15 liters per animal per day"
+      },
+      "uses": {
+        "liquid_manure": {
+          "description": "Direct application to crops",
+          "method": "Dilute 1:10 with water",
+          "benefits": "Rich in nitrogen, immediate effect",
+          "application": "Spray on crops or soil"
+        },
+        "biogas": {
+          "description": "Mix with dung for biogas",
+          "benefit": "Increases gas production"
+        },
+        "pest_repellent": {
+          "description": "Fermented urine repels pests",
+          "method": "Ferment for 15 days, dilute and spray"
+        }
+      }
+    },
+    "waste_water_management": {
+      "sources": "Shed washing, milk room, animal washing",
+      "treatment": {
+        "primary": "Screen to remove solids",
+        "secondary": "Settling tank",
+        "tertiary": "Soak pit or constructed wetland"
+      },
+      "reuse": "Treated water for irrigation, cleaning"
+    },
+    "integrated_waste_management": {
+      "description": "Complete utilization of all waste",
+      "system": [
+        "Solid waste → Biogas → Gas + Slurry",
+        "Slurry → Vermicompost → Premium manure",
+        "Urine → Liquid manure → Crop nutrition",
+        "Waste water → Treatment → Irrigation"
+      ],
+      "benefits": [
+        "Zero waste farm",
+        "Additional income",
+        "Clean environment",
+        "Reduced input cost",
+        "Sustainable farming"
+      ]
+    },
+    "economics": {
+      "biogas_benefits": {
+        "gas_value": "Rs. 500-800 per month (cooking)",
+        "slurry_value": "Rs. 300-500 per month (manure)",
+        "total_annual": "Rs. 10,000-15,000"
+      },
+      "vermicompost": {
+        "production": "500-600 kg per year from 5 animals",
+        "value": "Rs. 4,000-6,000 per year",
+        "own_use": "Saves fertilizer cost"
+      },
+      "total_benefit": "Rs. 15,000-25,000 per year from waste"
+    },
+    "environmental_benefits": {
+      "pollution_control": [
+        "Reduces water pollution",
+        "Prevents soil contamination",
+        "Controls odor",
+        "Reduces fly breeding"
+      ],
+      "climate_change": [
+        "Reduces methane emission",
+        "Carbon sequestration in soil",
+        "Replaces chemical fertilizers",
+        "Reduces fossil fuel use"
+      ],
+      "health": [
+        "Clean farm environment",
+        "Reduces disease spread",
+        "Better animal health",
+        "Improved milk quality"
+      ]
+    },
+    "government_support": {
+      "biogas_subsidy": {
+        "scheme": "MNRE biogas program",
+        "subsidy": "Rs. 10,000-15,000 per plant",
+        "contact": "District renewable energy office"
+      },
+      "organic_farming": {
+        "support": "Under organic farming schemes",
+        "training": "Free training on compost making",
+        "certification": "Organic certification support"
+      }
+    },
+    "dos_and_donts": {
+      "do": [
+        "Collect dung and urine separately",
+        "Use waste productively",
+        "Maintain cleanliness",
+        "Regular removal from shed",
+        "Proper storage",
+        "Follow safety in biogas"
+      ],
+      "dont": [
+        "Don't dump waste in open",
+        "Don't let waste flow to water bodies",
+        "Don't waste the resource",
+        "Don't ignore environmental regulations",
+        "Don't mix with garbage"
+      ]
+    },
+    "source": "ICAR, MNRE, DAHD",
+    "advisory": "Dairy waste is valuable resource, not waste. Proper management provides additional income and clean environment. Contact KVK or renewable energy office for technical guidance and subsidies."
+  }
+}

@@ -1,0 +1,215 @@
+{
+  "calf_management": {
+    "language": "english",
+    "newborn_care": {
+      "description": "Critical first hours determine calf survival and future productivity",
+      "immediate_care": {
+        "breathing": [
+          "Clear mucus from nose and mouth immediately",
+          "Hang calf upside down briefly if needed",
+          "Rub vigorously with dry cloth",
+          "Artificial respiration if not breathing"
+        ],
+        "navel_cord": [
+          "Cut 3-4 inches from body if too long",
+          "Apply 7% tincture iodine immediately",
+          "Repeat iodine application for 2-3 days",
+          "Prevents navel ill infection"
+        ],
+        "warmth": [
+          "Dry calf completely with clean cloth",
+          "Provide warm, draft-free area",
+          "Use heat lamp in cold weather",
+          "Prevent hypothermia"
+        ]
+      },
+      "colostrum_feeding": {
+        "description": "First milk - most critical for calf survival",
+        "importance": [
+          "Provides antibodies (immunity)",
+          "Laxative effect - clears meconium",
+          "Rich in nutrients and vitamins",
+          "Protects against diseases"
+        ],
+        "timing": "Within 1 hour of birth (critical)",
+        "quantity": "10% of body weight (4-5 liters for 40 kg calf)",
+        "duration": "First 3 days",
+        "quality_check": "Thick, yellowish, sticky",
+        "storage": "Can be frozen for future use",
+        "failure_consequences": [
+          "High mortality rate",
+          "Weak immunity",
+          "Poor growth",
+          "Susceptible to diseases"
+        ]
+      }
+    },
+    "milk_feeding": {
+      "description": "Proper milk feeding for first 2-3 months",
+      "quantity": {
+        "week_1": "10% of body weight daily",
+        "week_2_onwards": "10% of body weight daily",
+        "example": "40 kg calf needs 4 liters milk per day"
+      },
+      "frequency": {
+        "first_week": "3 times daily",
+        "second_week_onwards": "2 times daily (morning and evening)"
+      },
+      "method": {
+        "bucket_feeding": "Teach calf to drink from bucket",
+        "advantages": "Hygienic, easy to monitor intake",
+        "temperature": "Body temperature (37-38°C)",
+        "cleanliness": "Clean bucket after each feeding"
+      },
+      "milk_types": {
+        "whole_milk": "Best option, own mother's milk preferred",
+        "milk_replacer": "Good quality commercial replacer",
+        "skim_milk": "Can be used with oil supplementation"
+      },
+      "weaning": {
+        "age": "3 months or 75 kg body weight",
+        "gradual_process": "Reduce milk over 1-2 weeks",
+        "ensure": "Calf eating adequate solid feed before weaning"
+      }
+    },
+    "calf_starter": {
+      "description": "Solid feed to develop rumen and early weaning",
+      "introduction": "From 1 week of age",
+      "composition": {
+        "ingredients": "Crushed maize, wheat bran, groundnut cake, mineral mixture",
+        "crude_protein": "20-22%",
+        "tdn": "70-75%",
+        "form": "Coarse texture, palatable"
+      },
+      "feeding": {
+        "start": "Small quantity (50 grams) from 1 week",
+        "increase": "Gradually increase as calf eats",
+        "target": "1-1.5 kg per day by 3 months",
+        "availability": "Always keep fresh starter available"
+      },
+      "benefits": [
+        "Early rumen development",
+        "Better growth rate",
+        "Early weaning possible",
+        "Reduced milk feeding cost"
+      ]
+    },
+    "fodder_feeding": {
+      "description": "Introduction of green and dry fodder",
+      "green_fodder": {
+        "start": "Small quantity from 2 weeks",
+        "type": "Tender, leafy, good quality",
+        "quantity": "Gradually increase to 5-8 kg by 3 months",
+        "benefits": "Vitamins, minerals, rumen development"
+      },
+      "dry_fodder": {
+        "start": "From 3-4 weeks",
+        "type": "Good quality hay",
+        "quantity": "Free choice",
+        "benefits": "Rumen development, fiber intake"
+      }
+    },
+    "housing": {
+      "description": "Proper housing prevents diseases and ensures growth",
+      "individual_pens": {
+        "age": "Birth to 2-3 months",
+        "size": "1.2m x 2m",
+        "advantages": [
+          "Prevents disease spread",
+          "Individual feeding",
+          "Easy monitoring",
+          "Prevents cross-sucking"
+        ]
+      },
+      "group_housing": {
+        "age": "After 3 months",
+        "grouping": "Similar age and size",
+        "space": "2-2.5 sq.m per calf"
+      },
+      "requirements": [
+        "Dry and clean bedding",
+        "Good ventilation",
+        "Protection from rain and sun",
+        "Separate from adult animals",
+        "Easy to clean and disinfect"
+      ]
+    },
+    "health_management": {
+      "description": "Preventive health care for calves",
+      "vaccination": {
+        "fmd": "3 months onwards, then every 6 months",
+        "hs": "6 months onwards, annual",
+        "bq": "6 months onwards, annual",
+        "brucellosis": "Female calves 4-8 months (S19 vaccine)"
+      },
+      "deworming": {
+        "first": "3 months of age",
+        "frequency": "Every 3 months",
+        "importance": "Prevents growth retardation"
+      },
+      "common_problems": {
+        "diarrhea": {
+          "causes": "Infection, overfeeding, dirty feeding equipment",
+          "signs": "Loose, watery feces, dehydration, weakness",
+          "management": [
+            "Continue milk feeding (reduce quantity)",
+            "Oral rehydration solution",
+            "Keep warm and clean",
+            "Consult veterinarian if severe"
+          ],
+          "prevention": "Colostrum, hygiene, proper feeding"
+        },
+        "pneumonia": {
+          "causes": "Cold, dampness, poor ventilation, stress",
+          "signs": "Coughing, nasal discharge, fever, difficulty breathing",
+          "management": "Immediate veterinary treatment required",
+          "prevention": "Dry housing, good ventilation, avoid drafts"
+        },
+        "navel_ill": {
+          "causes": "Infection through navel cord",
+          "signs": "Swollen navel, fever, joint swelling, unable to stand",
+          "management": "Emergency veterinary treatment",
+          "prevention": "Proper navel cord treatment with iodine"
+        }
+      }
+    },
+    "growth_monitoring": {
+      "description": "Regular monitoring ensures proper development",
+      "weight_recording": {
+        "frequency": "Monthly",
+        "target_growth": "500-600 grams per day",
+        "first_calving": "24-30 months at 350-400 kg"
+      },
+      "body_measurements": {
+        "heart_girth": "Indicates body weight",
+        "height": "Indicates skeletal growth",
+        "body_condition": "Visual assessment"
+      },
+      "records": [
+        "Date of birth",
+        "Birth weight",
+        "Monthly weights",
+        "Vaccination dates",
+        "Deworming dates",
+        "Any illness and treatment"
+      ]
+    },
+    "male_calf_management": {
+      "description": "Management of male calves",
+      "options": {
+        "breeding_bull": "Select superior calves from high-yielding mothers",
+        "draught_purpose": "Train for farm work",
+        "meat_production": "Rear for beef",
+        "sale": "Sell to other farmers or organizations"
+      },
+      "feeding": "Similar to female calves for first 6 months",
+      "castration": {
+        "age": "6-12 months if not for breeding",
+        "method": "By veterinarian only",
+        "benefits": "Easier management, better meat quality"
+      }
+    },
+    "source": "ICAR, NDDB, DAHD",
+    "advisory": "Calf mortality is highest in first month. Proper colostrum feeding and hygiene are critical. Consult veterinarian immediately if calf shows signs of illness. Never delay treatment in young calves."
+  }
+}

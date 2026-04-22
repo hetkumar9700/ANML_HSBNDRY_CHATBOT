@@ -1,0 +1,221 @@
+{
+  "housing_management": {
+    "language": "english",
+    "description": "Scientific housing for health, comfort, and productivity",
+    "importance": [
+      "Protection from weather extremes",
+      "Disease prevention",
+      "Improved milk production",
+      "Better reproductive performance",
+      "Reduced stress"
+    ],
+    "housing_systems": {
+      "loose_housing": {
+        "description": "Animals free to move in covered area with separate feeding and resting areas",
+        "advantages": [
+          "Better animal comfort",
+          "Natural behavior",
+          "Lower construction cost",
+          "Easy expansion",
+          "Better health"
+        ],
+        "space_requirements": {
+          "covered_area": "3.5-4 sq.m per animal",
+          "open_area": "8-10 sq.m per animal",
+          "feeding_space": "60-75 cm per animal",
+          "water_trough": "10 cm per animal"
+        },
+        "suitable_for": "Medium to large herds"
+      },
+      "tie_stall": {
+        "description": "Individual stalls where animals are tied",
+        "advantages": [
+          "Individual feeding",
+          "Easy monitoring",
+          "Suitable for small herds"
+        ],
+        "disadvantages": [
+          "Restricted movement",
+          "Higher labor",
+          "More stress"
+        ],
+        "dimensions": {
+          "length": "2.1-2.3 m",
+          "width": "1.0-1.2 m",
+          "manger_width": "60-75 cm"
+        },
+        "suitable_for": "Small herds (2-10 animals)"
+      }
+    },
+    "shed_design": {
+      "orientation": {
+        "direction": "East-West (long axis)",
+        "reason": "Minimum direct sunlight inside shed"
+      },
+      "roof": {
+        "height": {
+          "center": "4.5-5 m",
+          "sides": "3-3.5 m"
+        },
+        "slope": "25-30 degrees for rain drainage",
+        "material": "Asbestos, GI sheets, tiles (with insulation)",
+        "overhang": "1-1.5 m for rain and sun protection"
+      },
+      "floor": {
+        "material": "Concrete with rough finish",
+        "slope": "1-2% towards drain",
+        "requirements": [
+          "Non-slippery",
+          "Easy to clean",
+          "Impervious",
+          "Durable"
+        ]
+      },
+      "walls": {
+        "height": "1.5-2 m (half wall)",
+        "material": "Brick, stone, or concrete",
+        "purpose": "Protection while allowing ventilation"
+      },
+      "ventilation": {
+        "importance": "Remove heat, moisture, and harmful gases",
+        "requirements": {
+          "ridge_ventilation": "Continuous along roof peak",
+          "side_openings": "Open sides with curtains",
+          "cross_ventilation": "Ensure air movement"
+        },
+        "indicators": "No ammonia smell, dry floor, comfortable animals"
+      },
+      "drainage": {
+        "slope": "Proper slope towards drain",
+        "drain_width": "15-20 cm",
+        "covered_drain": "Prevent accidents",
+        "disposal": "Connect to biogas or waste treatment"
+      }
+    },
+    "special_facilities": {
+      "calving_box": {
+        "description": "Separate area for calving",
+        "size": "3m x 3m",
+        "features": "Clean, dry, well-lit, isolated",
+        "bedding": "Thick layer of clean straw"
+      },
+      "sick_animal_pen": {
+        "description": "Isolation area for sick animals",
+        "location": "Away from main shed",
+        "size": "As per requirement",
+        "features": "Easy access, good ventilation"
+      },
+      "calf_pens": {
+        "type": "Individual pens for young calves",
+        "size": "1.2m x 2m per calf",
+        "location": "Separate from adult animals",
+        "features": "Dry, draft-free, easy to clean"
+      },
+      "feed_storage": {
+        "concentrate_store": "Dry, rat-proof, ventilated",
+        "fodder_storage": "Covered area for dry fodder",
+        "silage_pit": "If silage making"
+      },
+      "milk_room": {
+        "description": "Clean area for milking and milk handling",
+        "features": [
+          "Separate from animal area",
+          "Tiled floor and walls",
+          "Water supply",
+          "Drainage",
+          "Cooling facility"
+        ]
+      },
+      "water_facility": {
+        "location": "Multiple points in shed",
+        "type": "Automatic waterers or troughs",
+        "capacity": "Adequate for all animals",
+        "cleanliness": "Easy to clean and refill"
+      }
+    },
+    "buffalo_specific": {
+      "wallowing_tank": {
+        "description": "Essential for buffalo comfort and heat stress relief",
+        "size": "3m x 4m x 1m depth for 10 buffaloes",
+        "location": "In open area",
+        "water": "Change regularly, keep clean",
+        "importance": "Buffaloes have poor heat tolerance"
+      },
+      "shade": {
+        "requirement": "More shade than cows",
+        "provision": "Trees, artificial shade nets"
+      }
+    },
+    "heat_stress_management": {
+      "description": "Critical in tropical climate",
+      "signs": [
+        "Panting",
+        "Reduced feed intake",
+        "Drop in milk yield",
+        "Standing instead of lying",
+        "Seeking shade"
+      ],
+      "management": {
+        "shade": "Adequate shade in open area",
+        "ventilation": "Fans in shed (especially for high-yielders)",
+        "cooling": "Sprinklers, foggers in extreme heat",
+        "water": "Cool, clean water always available",
+        "feeding": "More feeding in cooler hours",
+        "wallowing": "For buffaloes"
+      }
+    },
+    "hygiene_sanitation": {
+      "daily_cleaning": [
+        "Remove dung and urine",
+        "Wash floor",
+        "Clean mangers and water troughs",
+        "Remove wet bedding"
+      ],
+      "weekly_cleaning": [
+        "Thorough washing of shed",
+        "Disinfection of floor",
+        "Clean walls and roof"
+      ],
+      "periodic": [
+        "Whitewashing (twice a year)",
+        "Repair and maintenance",
+        "Pest control"
+      ],
+      "disinfection": {
+        "frequency": "Weekly or after disease outbreak",
+        "materials": "Phenol, bleaching powder, lime",
+        "method": "Spray or wash after cleaning"
+      }
+    },
+    "lighting": {
+      "natural_light": "Maximize through proper design",
+      "artificial_light": {
+        "requirement": "For early morning and evening milking",
+        "intensity": "Adequate for work",
+        "placement": "Avoid direct glare on animals"
+      }
+    },
+    "cost_estimation": {
+      "loose_housing": {
+        "per_animal": "Rs. 15,000 - 25,000",
+        "includes": "Covered area, feeding area, basic facilities"
+      },
+      "tie_stall": {
+        "per_animal": "Rs. 20,000 - 30,000",
+        "includes": "Individual stall with manger"
+      },
+      "note": "Costs vary by location, materials, and specifications"
+    },
+    "common_mistakes": [
+      "Insufficient ventilation",
+      "Poor drainage",
+      "Slippery floor",
+      "Inadequate space",
+      "Wrong orientation",
+      "No provision for heat stress",
+      "Mixing sick and healthy animals"
+    ],
+    "source": "ICAR, NDDB, DAHD",
+    "advisory": "Proper housing is investment, not expense. Good housing reduces disease, improves production, and makes management easier. Consult experts before construction."
+  }
+}

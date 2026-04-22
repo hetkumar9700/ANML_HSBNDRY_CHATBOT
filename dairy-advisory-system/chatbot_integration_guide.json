@@ -1,0 +1,302 @@
+{
+  "chatbot_integration_guide": {
+    "version": "5.0.0",
+    "description": "Complete guide for integrating dairy advisory knowledge base into chatbot systems",
+    "architecture": {
+      "data_layer": {
+        "structure": "JSON files organized by language and module",
+        "loading": "Load required modules based on user query",
+        "caching": "Cache frequently accessed modules",
+        "indexing": "Create search index for fast retrieval"
+      },
+      "intent_layer": {
+        "classification": "Use intent_patterns.json for query classification",
+        "nlp": "Natural language processing for query understanding",
+        "context": "Maintain conversation context",
+        "multilingual": "Language detection and routing"
+      },
+      "response_layer": {
+        "generation": "Template-based or AI-generated responses",
+        "formatting": "User-friendly formatting with disclaimers",
+        "calculation": "Use calculation_engine.json for numerical queries",
+        "fallback": "Handle unknown queries gracefully"
+      }
+    },
+    "implementation_steps": {
+      "step_1_setup": {
+        "description": "Initialize knowledge base",
+        "tasks": [
+          "Load all JSON files into memory or database",
+          "Create search indices",
+          "Set up language detection",
+          "Configure intent classifier"
+        ],
+        "code_example": {
+          "language": "javascript",
+          "snippet": "const knowledgeBase = {\n  english: {\n    breeds: require('./english/breed_information.json'),\n    diseases: require('./english/disease_management.json'),\n    // ... load all modules\n  },\n  hindi: { /* ... */ },\n  gujarati: { /* ... */ }\n};"
+        }
+      },
+      "step_2_intent_detection": {
+        "description": "Classify user query",
+        "methods": {
+          "keyword_matching": "Simple pattern matching from intent_patterns.json",
+          "ml_classification": "Train ML model on intent patterns",
+          "hybrid": "Combine both approaches"
+        },
+        "code_example": {
+          "language": "javascript",
+          "snippet": "function detectIntent(query) {\n  const patterns = intentPatterns.intent_patterns;\n  for (let intent in patterns) {\n    for (let pattern of patterns[intent].patterns) {\n      if (query.toLowerCase().includes(pattern.toLowerCase())) {\n        return patterns[intent].action;\n      }\n    }\n  }\n  return 'general_query';\n}"
+        }
+      },
+      "step_3_query_processing": {
+        "description": "Process query based on intent",
+        "calculation_queries": {
+          "milk_production": {
+            "extract": "Daily milk quantity",
+            "calculate": "monthly = daily × 30, yearly = daily × 300",
+            "respond": "Formatted calculation result"
+          },
+          "profit_calculation": {
+            "extract": "Daily milk, price, costs",
+            "calculate": "Use formulas from calculation_engine.json",
+            "respond": "Detailed breakdown"
+          }
+        },
+        "information_queries": {
+          "disease": {
+            "identify": "Disease name from query",
+            "retrieve": "Disease info from disease_management.json",
+            "format": "Symptoms, management, prevention with disclaimer"
+          },
+          "breed": {
+            "identify": "Breed name",
+            "retrieve": "Breed info from breed_information.json",
+            "format": "Characteristics, advantages, management"
+          }
+        }
+      },
+      "step_4_response_generation": {
+        "description": "Generate user-friendly response",
+        "components": {
+          "main_content": "Relevant information from knowledge base",
+          "disclaimer": "Medical/advisory disclaimer if applicable",
+          "source": "Data source reference",
+          "follow_up": "Suggested related questions"
+        },
+        "formatting": {
+          "text": "Clear, concise language",
+          "structure": "Bullet points, numbered lists",
+          "emphasis": "Highlight important points",
+          "language": "Match user's language preference"
+        }
+      }
+    },
+    "query_handling_examples": {
+      "example_1_milk_calculation": {
+        "user_query": "My cow gives 12 liters milk daily. How much monthly?",
+        "processing": {
+          "intent": "calculate_milk_production",
+          "extract": {"daily_milk": 12},
+          "calculate": {"monthly": 360, "yearly": 3600},
+          "response": "Your cow producing 12 liters daily will give:\n- Monthly: 360 liters (12 × 30)\n- Yearly: 3,600 liters (12 × 300)\n\nNote: Yearly calculation accounts for dry period."
+        }
+      },
+      "example_2_profit_calculation": {
+        "user_query": "I have 2 cows giving 10 and 12 liters. Milk price Rs 45. Feed cost Rs 200 per cow. What is my profit?",
+        "processing": {
+          "intent": "calculate_economics",
+          "extract": {
+            "animals": [{"milk": 10}, {"milk": 12}],
+            "price": 45,
+            "daily_cost_per_animal": 200
+          },
+          "calculate": {
+            "total_daily_milk": 22,
+            "monthly_milk": 660,
+            "monthly_income": 29700,
+            "monthly_cost": 12000,
+            "monthly_profit": 17700
+          },
+          "response": "Your 2 cows producing 22 liters daily:\n\nMonthly Production: 660 liters\nMonthly Income: ₹29,700\nMonthly Feed Cost: ₹12,000\nMonthly Profit: ₹17,700\n\nProfit per cow: ₹8,850/month"
+        }
+      },
+      "example_3_disease_query": {
+        "user_query": "My cow has swollen udder and reduced milk. What to do?",
+        "processing": {
+          "intent": "diagnose_health_issue",
+          "identify": "Symptoms match mastitis",
+          "retrieve": "disease_management.json -> mastitis",
+          "response": "Based on symptoms (swollen udder, reduced milk), this could be MASTITIS.\n\nImmediate Actions:\n1. Isolate the animal\n2. Contact veterinarian immediately\n3. Frequent milking of affected quarter\n4. Apply hot fomentation\n5. Discard milk from affected quarter\n\nPrevention:\n- Maintain strict milking hygiene\n- Pre and post milking teat dipping\n- Clean and dry bedding\n\n⚠️ IMPORTANT: Never administer antibiotics without veterinary prescription. Consult veterinarian immediately for proper diagnosis and treatment.\n\nSource: ICAR, DAHD"
+        }
+      },
+      "example_4_breed_query": {
+        "user_query": "Tell me about Gir cow",
+        "processing": {
+          "intent": "breed_information",
+          "identify": "Gir cow",
+          "retrieve": "breed_information.json -> cows -> gir",
+          "response": "GIR COW - Indigenous breed from Gujarat\n\nOrigin: Gir forests of Gujarat\n\nCharacteristics:\n- Color: Red to spotted white\n- Milk yield: 10-15 liters/day\n- Fat content: 4.5-5%\n- Body weight: 400-450 kg (female)\n\nAdvantages:\n✓ Heat tolerant\n✓ Disease resistant\n✓ Good mothering ability\n✓ Adaptable to harsh conditions\n\nManagement Tips:\n• Provide adequate shade\n• Ensure clean drinking water\n• Regular deworming every 3 months\n• Balanced nutrition with minerals\n\nSource: NDDB, ICAR"
+        }
+      },
+      "example_5_emergency": {
+        "user_query": "My buffalo suddenly fell down and can't stand",
+        "processing": {
+          "intent": "emergency_response",
+          "identify": "Unable to stand - possible milk fever",
+          "retrieve": "emergency_response.json -> milk_fever",
+          "response": "🚨 EMERGENCY - Possible MILK FEVER\n\nImmediate Actions:\n1. Call veterinarian IMMEDIATELY\n2. Keep animal warm (use blankets)\n3. Prop up on chest (not flat)\n4. Turn animal every 2 hours\n5. Do NOT give anything by mouth if unconscious\n\nUrgency: EXTREME - Can die within hours\n\n⚠️ Only veterinarian can give IV calcium injection. Improper treatment can be fatal.\n\nEmergency Contacts:\n- Local Veterinarian: [Keep number ready]\n- Veterinary Hospital: [24-hour facility]\n- Helpline: 1962 (Kisan Call Center)\n\nSource: ICAR, DAHD"
+        }
+      }
+    },
+    "multilingual_support": {
+      "language_detection": {
+        "methods": [
+          "User preference setting",
+          "Automatic detection from query",
+          "Browser/device language",
+          "Location-based default"
+        ],
+        "fallback": "English as default"
+      },
+      "response_language": {
+        "match_query": "Respond in same language as query",
+        "transliteration": "Support for regional language input in English script",
+        "mixed_language": "Handle code-mixing (Hinglish, etc.)"
+      },
+      "content_availability": {
+        "check": "Verify content exists in requested language",
+        "fallback": "Use English if translation not available",
+        "notify": "Inform user about language availability"
+      }
+    },
+    "calculation_engine_integration": {
+      "milk_production": {
+        "inputs": ["daily_milk_liters"],
+        "outputs": {
+          "monthly": "daily_milk × 30",
+          "yearly": "daily_milk × 300"
+        },
+        "validation": "Check realistic values (0-50 liters)"
+      },
+      "economics": {
+        "inputs": [
+          "daily_milk_per_animal",
+          "number_of_animals",
+          "price_per_liter",
+          "daily_cost_per_animal"
+        ],
+        "calculations": {
+          "total_daily_milk": "sum(daily_milk_per_animal)",
+          "monthly_milk": "total_daily_milk × 30",
+          "monthly_income": "monthly_milk × price_per_liter",
+          "monthly_cost": "number_of_animals × daily_cost_per_animal × 30",
+          "monthly_profit": "monthly_income - monthly_cost",
+          "profit_per_animal": "monthly_profit / number_of_animals"
+        },
+        "formatting": "Currency format, decimal places"
+      }
+    },
+    "error_handling": {
+      "unknown_query": {
+        "response": "I don't have specific information about that. Could you please rephrase or ask about:\n- Breed information\n- Disease management\n- Feeding and nutrition\n- Milk production\n- Government schemes\n- Emergency situations",
+        "log": "Log unknown queries for improvement"
+      },
+      "ambiguous_query": {
+        "response": "I need more information. Are you asking about:\n1. [Option 1]\n2. [Option 2]\n3. [Option 3]",
+        "clarification": "Ask follow-up questions"
+      },
+      "out_of_scope": {
+        "response": "I specialize in cow and buffalo dairy farming. For other animals or topics, please consult appropriate experts.",
+        "boundary": "Clearly define scope"
+      }
+    },
+    "safety_features": {
+      "medical_disclaimer": {
+        "trigger": "Any disease, health, or treatment query",
+        "message": "⚠️ This information is for educational purposes only. Always consult a licensed veterinarian for diagnosis and treatment.",
+        "placement": "At end of every medical response"
+      },
+      "emergency_detection": {
+        "keywords": ["emergency", "urgent", "dying", "can't stand", "bleeding", "severe"],
+        "response": "🚨 This appears to be an EMERGENCY. Please contact veterinarian IMMEDIATELY. Emergency Helpline: 1962",
+        "priority": "Show emergency contacts prominently"
+      },
+      "dosage_restriction": {
+        "rule": "Never provide specific medicine dosages",
+        "response": "Medicine dosages must be prescribed by veterinarian only based on animal's condition.",
+        "enforcement": "Filter out any dosage information"
+      }
+    },
+    "conversation_context": {
+      "session_management": {
+        "track": "User's previous queries in session",
+        "context": "Use context for follow-up questions",
+        "example": "User asks about Gir cow, then 'feeding' - understand as 'Gir cow feeding'"
+      },
+      "multi_turn": {
+        "support": "Handle multi-turn conversations",
+        "clarification": "Ask for missing information",
+        "confirmation": "Confirm understanding before calculation"
+      }
+    },
+    "analytics_tracking": {
+      "metrics": [
+        "Query volume by category",
+        "Popular topics",
+        "Language preferences",
+        "Response satisfaction",
+        "Unknown queries",
+        "Emergency queries"
+      ],
+      "improvement": "Use analytics to improve knowledge base and responses"
+    },
+    "api_design": {
+      "endpoint": "/api/dairy-advisory",
+      "method": "POST",
+      "request": {
+        "query": "User's question",
+        "language": "en|hi|gu",
+        "session_id": "For context tracking",
+        "user_location": "Optional, for localized info"
+      },
+      "response": {
+        "intent": "Detected intent",
+        "answer": "Main response text",
+        "disclaimer": "If applicable",
+        "source": "Data source",
+        "related_topics": ["Array of related topics"],
+        "follow_up_questions": ["Suggested questions"]
+      }
+    },
+    "performance_optimization": {
+      "caching": "Cache frequently accessed modules",
+      "lazy_loading": "Load modules on demand",
+      "indexing": "Create search index for fast lookup",
+      "compression": "Compress JSON for faster loading"
+    },
+    "testing": {
+      "unit_tests": "Test each intent handler",
+      "integration_tests": "Test end-to-end flow",
+      "language_tests": "Test all language variants",
+      "edge_cases": "Test unusual queries",
+      "load_tests": "Test performance under load"
+    },
+    "deployment": {
+      "platforms": [
+        "Web chatbot",
+        "Mobile app",
+        "WhatsApp bot",
+        "Telegram bot",
+        "Voice assistant",
+        "SMS service"
+      ],
+      "considerations": [
+        "Offline capability for rural areas",
+        "Low bandwidth optimization",
+        "Voice input support",
+        "Image recognition (for disease diagnosis)",
+        "Location-based services"
+      ]
+    }
+  }
+}
